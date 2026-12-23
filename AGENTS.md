@@ -15,3 +15,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+
+## TDSA BMS project collaboration rules
+
+Before substantial work read `Docs/README.md`, `Docs/02-CURRENT-STATE.md`, `Docs/03-ARCHITECTURE.md`, and `Docs/08-AGENT-HANDOFF.md`. This repository is a Next.js-based simulator with a **planned** dedicated BMS LMS; do not describe LMS features as implemented. Preserve `_/PSU VR - Demo/` as legacy reference and do not modify it without explicit scope. Keep 3D rendering, deterministic simulation rules, and server-side assessment validation separate. Protect learner data and credentials; check licenses before reusing assets. Work through scoped branches and PRs; update Docs, tests and decisions with changes. The repository is the shared cross-agent source of truth, not private chat history.
