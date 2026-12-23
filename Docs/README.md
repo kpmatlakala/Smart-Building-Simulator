@@ -1,0 +1,20 @@
+# BMS Simulator & Dedicated LMS — Documentation Hub
+
+Status: **planning / architecture baseline**, 2026-12-23. This is a living record, not a claim that LMS features exist.
+
+## Read first
+1. [Project charter](01-PROJECT-CHARTER.md)
+2. [Current-state audit](02-CURRENT-STATE.md)
+3. [Architecture](03-ARCHITECTURE.md)
+4. [LMS requirements](04-LMS-REQUIREMENTS.md)
+5. [Simulation curriculum](05-SIMULATION-CURRICULUM.md)
+6. [Roadmap and acceptance criteria](06-ROADMAP.md)
+7. [Decisions](07-DECISIONS.md)
+8. [Agent collaboration protocol](08-AGENT-HANDOFF.md)
+9. [References and provenance](09-REFERENCES.md)
+
+## Working agreement
+GitHub is the shared source of truth across ChatGPT, Codex, Copilot and human contributors. Discussions in any chat are proposals until recorded in a PR, issue or versioned document. Prefer small reviewed PRs. Do not overwrite the preserved PSU VR prototype or commit credentials, learner PII or confidential accreditation records.
+
+## Update discipline
+Every meaningful feature PR updates affected Docs, tests and an entry in the decision log if architecture or scope changes. Use explicit labels **Implemented**, **Proposed**, **Unverified**. Keep qualification details subject to authoritative curriculum verification.
