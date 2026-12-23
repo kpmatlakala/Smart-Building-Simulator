@@ -13,6 +13,10 @@ Status: **planning / architecture baseline**, 2026-12-23. This is a living recor
 8. [Agent collaboration protocol](08-AGENT-HANDOFF.md)
 9. [References and provenance](09-REFERENCES.md)
 
+## Building design handoffs
+
+[Study 01 simulator handoff](handoffs/study-01/README.md) includes the static GLB, 13 space reference points, a blank equipment review template and browser test steps.
+
 ## Working agreement
 GitHub is the shared source of truth across ChatGPT, Codex, Copilot and human contributors. Discussions in any chat are proposals until recorded in a PR, issue or versioned document. Prefer small reviewed PRs. Do not overwrite the preserved PSU VR prototype or commit credentials, learner PII or confidential accreditation records.
 
