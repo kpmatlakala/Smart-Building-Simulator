@@ -1,0 +1,40 @@
+#TechStack & Workflow
+
+Modeling
+Figma - To create Image Textures and custom SVGs
+PureRef - References
+University Resources - Floor Plan
+Blender - 3D modeling
+Blender Plugins - UV Packmaster, SimpleBake, BlenderKit
+Photoshop/PowerPoint - Edit textures slightly if Figma can’t do it
+Lighting setup I used: https://youtu.be/cPDdjTh0EYM
+PBR Textures and HDRIs:
+https://polyhaven.com/
+https://ambientcg.com/
+BlenderMarket and ArtStation for some assets
+
+Backend
+Express.js - easy server setup
+Socket.io - Makes working with web sockets easy
+
+Frontend
+Vite.js - Easy to use, decently fast almost no config bundler
+Three.js - Makes working with WebGL easy
+HTML/SCSS/JS
+Other Packages
+concurrently - start frontend and backend at the same time
+Include-media - easy to use media queries for scss
+nipplejs - easy to use joystick for mobile and touch devices
+gsap - for easier animations
+
+Miscellaneous
+https://transfonter.org/ - Convert downloaded fonts into WOFF and WOFF2 files. Also provides ready to use CSS imports for you.
+https://squoosh.app/ - Incredible image optimization tool open sourced by google https://github.com/GoogleChromeLabs/squoosh
+https://basis.dev.jibencaozuo.com/ - Convert textures to basis
+https://matheowis.github.io/HDRI-to-CubeMap/ - convert HDRI to cubetexture for three.js
+https://www.mixamo.com/ - character animations
+https://readyplayer.me/ - free characters
+Google fonts
+Heroku for deployment
+
+If you think of a tool, just look it up, it probably exists!!!
