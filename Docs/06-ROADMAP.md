@@ -1,5 +1,10 @@
 # Roadmap and delivery gates
 
+## Orientation precursor — V0.1
+
+Implemented on the feature branch: original training hall/mannequins, third-person controls, collision, one fictional orientation station and text alternative. External reference assets await clearance. This precedes Phase 1 equipment selection; it does not close that milestone. Next: validate Study 01 dimensions/collision and physical Android behaviour using the [conversion checklist](10-WALKTHROUGH.md#study-01--tdsa-building-conversion-checklist--proposed).
+
+
 ## Phase 0 — baseline (this PR)
 Document existing assets, boundaries, agent rules, risks and product decisions. No new LMS functionality claimed.
 

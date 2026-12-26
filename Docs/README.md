@@ -1,5 +1,10 @@
 # BMS Simulator & Dedicated LMS — Documentation Hub
 
+## Current delivery
+
+The V0.1 orientation is implemented on the feature branch. See [walkthrough, verification and asset provenance](10-WALKTHROUGH.md). Broader LMS and equipment capabilities below remain planning material.
+
+
 Status: **planning / architecture baseline**, 2026-12-23. This is a living record, not a claim that LMS features exist.
 
 ## Read first

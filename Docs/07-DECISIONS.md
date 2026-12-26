@@ -20,4 +20,9 @@
 **Decision:** GitHub PRs/issues and versioned Docs govern implementation; chat summaries are non-authoritative until committed.
 
 ## Pending ADRs
-Auth, database, storage, hosting, analytics, R3F adoption, testing framework, external LMS protocol, and course accreditation mappings.
+Auth, database, storage, hosting, analytics, R3F adoption, external LMS protocol, and course accreditation mappings.
+
+## ADR-005 — Playable orientation before equipment and LMS
+**Status:** Implemented on feature/simulator-walkthrough, 2026-12-26.
+**Decision:** Deliver a browser-only orientation first. Use original primitive hall/mannequins while component-level asset clearance is unverified; keep the archive intact. Use existing Three.js with capsule/octree collisions and pure in-memory task rules. No R3F, backend or global store is needed. Node tests cover task/physics; Playwright covers desktop/touch walkthroughs.
+**Consequences:** No realistic equipment, grades, authentication, persistence or multiplayer in V0.1. Study 01 conversion and physical Android checks remain next.
