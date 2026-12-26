@@ -106,7 +106,7 @@ export default function Simulator() {
   return <main className={styles.shell}>
     <header className={styles.header}>
       <Link href="/" className={styles.brand} aria-label="TDSA home"><span className={styles.brandMark}>T</span><span>TDSA<small>THE DATA SCIENCE ACADEMY</small></span></Link>
-      <span className={styles.edition}>BMS SIMULATOR <b>V0.1</b></span>
+      <span className={styles.edition}>BMS SIMULATOR <b>V0.2</b></span>
       <Link href="/" className={styles.exit}>Exit ↗</Link>
     </header>
     {!entered ? <section className={styles.welcome}>
@@ -115,7 +115,8 @@ export default function Simulator() {
         <h1>Your first step<br />inside the system.</h1>
         <p>Choose your training avatar. Explore the hall, get comfortable with the controls, and find your first practice station.</p>
         <div className={styles.tags}><span>Single player</span><span>Desktop + touch</span><span>Simulated exercise</span></div>
-        <p className={styles.note}>Original training hall and animated mannequins. Reference assets await reuse clearance. Progress lasts for this visit.</p>
+        <p className={styles.note}>Progress lasts for this visit.</p>
+        <Link className={styles.fireLink} href="/simulator/fire">Phase 2 · Fire alarm exercise →</Link>
       </div>
       <div className={styles.selection}>
         <p className={styles.eyebrow}>01 / CHOOSE YOUR AVATAR</p>
@@ -141,7 +142,8 @@ export default function Simulator() {
         <aside className={styles.mission} aria-label="Orientation task list">
           <p className={styles.eyebrow}>ORIENTATION / 01</p>
           <h1>{task === "complete" ? "Orientation complete" : snapshot.eligible ? "Inspect station" : "Find the practice station"}</h1>
-          <p>{task === "complete" ? "You’re ready for the next step. Reset to explore again." : "Follow the teal floor markers to the simulated BMS station."}</p>
+          <p>{task === "complete" ? "You’re ready for the next step." : "Follow the teal floor markers to the simulated BMS station."}</p>
+          {task === "complete" && <Link className={styles.fireLink} href="/simulator/fire">Fire alarm exercise →</Link>}
           <ol><li>Explore the training hall</li><li>{task === "complete" ? "✓" : "○"} Inspect BMS practice station</li></ol>
           <button className={styles.textLink} onClick={inspectText} disabled={task === "complete"}>Text inspection alternative</button>
         </aside>
@@ -180,7 +182,7 @@ export default function Simulator() {
         <p className={styles.eyebrow}>PRACTICE STATION / BMS-01</p>
         <h2 id="station-title">Meet your building systems station.</h2>
         <p>This fictional, free-standing BMS practice station introduces the place where future exercises will explain building system status, equipment, and simulated faults.</p>
-        <p>For this orientation, locate the station and inspect this information. No alarm control or fault diagnosis is active yet.</p>
+        <p>For this orientation, locate the station and inspect this information. Continue to the fire alarm exercise after orientation.</p>
         <div className={styles.callout}>SIMULATED EXERCISE · This station does not represent a real installation, alarm zone, or compliance assessment.</div>
         <button ref={completeButton} className={styles.primary} onClick={() => closeTask(true)}>Complete orientation ✓</button>
         <button className={styles.textLink} onClick={() => closeTask(false)}>Back to exploring</button>

@@ -1,5 +1,11 @@
 # Roadmap and delivery gates
 
+## V0.2 feature branch
+
+Study 01 orbit view, device selection and both Phase 2 exercises are implemented.
+See [current state](02-CURRENT-STATE.md). The physical Android and performance
+gates below remain open. The original hall remains the walkable environment.
+
 ## Orientation precursor — V0.1
 
 Implemented on the feature branch: original training hall/mannequins, third-person controls, collision, one fictional orientation station and text alternative. External reference assets await clearance. This precedes Phase 1 equipment selection; it does not close that milestone. Next: validate Study 01 dimensions/collision and physical Android behaviour using the [conversion checklist](10-WALKTHROUGH.md#study-01--tdsa-building-conversion-checklist--proposed).

@@ -1,4 +1,13 @@
-# Current state — simulator V0.1
+# Current state — simulator V0.2
+
+## Phase 2 branch
+
+At /simulator/fire, Study 01 loads from public/TDSA_FloorPlan_v0.3.
+Two selectable room markers and a keyboard-accessible device list drive the same
+fictional exercises. Alarm and fault inputs are independent. Acknowledge, clear
+the input and reset each simulated channel to finish. Rejected actions remain in
+the event log. Restart clears this in-memory session. Text mode works without WebGL.
+The model is an orbit view. Avatar navigation stays in the original hall.
 
 ## Implemented on feature/simulator-walkthrough
 
@@ -25,8 +34,7 @@ Status applies to this feature branch until its PR is merged.
 
 ## Proposed / not implemented
 
-Study 01 building integration, realistic equipment, deterministic fire/fault
-simulation, assessments, LMS, enrolments, authentication, persistence,
+Study 01 avatar navigation, realistic equipment, approved device locations, assessments, LMS, enrolments, authentication, persistence,
 multiplayer, production integration and VR.
 
 ## Unverified / remaining risks

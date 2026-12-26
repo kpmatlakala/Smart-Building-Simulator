@@ -2,7 +2,7 @@
 
 ## Current delivery
 
-The V0.1 orientation is implemented on the feature branch. See [walkthrough, verification and asset provenance](10-WALKTHROUGH.md). Broader LMS and equipment capabilities below remain planning material.
+V0.2 adds the [Study 01 fire exercise](02-CURRENT-STATE.md) to the V0.1 orientation. See [walkthrough, verification and asset provenance](10-WALKTHROUGH.md). Broader LMS and equipment capabilities below remain planning material.
 
 
 Status: **planning / architecture baseline**, 2026-12-23. This is a living record, not a claim that LMS features exist.

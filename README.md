@@ -1,7 +1,14 @@
 # TDSA Smart Building Simulator
 
 A Next.js / React / TypeScript / Three.js application for technical training.
-V0.1 implements a single-player orientation at **/simulator**.
+V0.2 adds a **/simulator/fire** exercise to the **/simulator** orientation.
+
+Select Reception or Server room in the Study 01 model or device list.
+Trigger the alarm and inject the fault. For each, acknowledge, clear the input
+and reset the panel. Try resetting early to see the feedback and event log.
+Switch to text mode at any time. All devices and zones are fictional.
+
+![Study 01 fire exercise](Docs/evidence/study-01-fire.png)
 
 ## Implemented
 
@@ -12,10 +19,8 @@ V0.1 implements a single-player orientation at **/simulator**.
 - Loading progress, failed-loading retry, unsupported-graphics guidance.
 - In-memory progress; no account or server connection required.
 
-The supplied Westgate/Ready Player Me assets remain archived while their
-individual reuse permissions are verified. The original hall/mannequins are the
-fallback specified in the development brief. No archived assets are copied into
-the active application. See [walkthrough and asset provenance](Docs/10-WALKTHROUGH.md).
+The reference library is available under public/psu. This build uses the TDSA
+model and the original training mannequins. See [walkthrough and asset provenance](Docs/10-WALKTHROUGH.md).
 
 ## Run locally
 
@@ -66,13 +71,12 @@ Text inspection provides the same orientation outcome without requiring navigati
 - `tests/`: task/configuration/collision tests and browser walkthrough tests.
 - `Docs/`: current state, future architecture, verification and handoff.
 - `_/PSU VR - Demo/`: preserved reference; not the active app.
-- `public/TDSA - Floor Plan v0.3 and 3D Study 01/`: supplied design inputs.
-- `Docs/handoffs/study-01/`: next building candidate.
+- `public/TDSA_FloorPlan_v0.3/`: supplied design inputs.
+- `Docs/handoffs/study-01/`: coordinate reference.
 
 ## Release boundaries
 
-This orientation precedes the roadmap's equipment milestone. TDSA building
-integration, real equipment simulation, fire logic, fault scenarios, LMS,
+Walkable Study 01 interiors, real equipment simulation, LMS,
 authentication, persistence, multiplayer and VR remain **Proposed**.
 Physical Android performance and asset clearance remain **Unverified**.
 No deployment is included.
