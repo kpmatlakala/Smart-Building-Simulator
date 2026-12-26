@@ -3,6 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 
 async function enter(page: Page, avatar = "Engineer") {
   await page.goto("/simulator");
+  await page.getByLabel("Training environment").selectOption("hall");
   await page.getByRole("button", { name: new RegExp(avatar + ".*training suit", "i") }).click();
   await page.getByRole("button", { name: /Enter training hall/ }).click();
   await expect(page.getByTestId("telemetry")).toHaveAttribute("data-grounded", "true", { timeout: 30_000 });
@@ -21,12 +22,12 @@ test("both avatars load, keyboard text alternative completes and reset repeats",
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await enter(page);
-  await mkdir("Docs/evidence", { recursive: true });
+  await mkdir("Docs/evidence/phase-2b/fallback", { recursive: true });
   await page.getByText("Controls & session", { exact: true }).click();
   const session = await page.locator("details").innerText();
-  await writeFile("Docs/evidence/" + info.project.name + "-metrics.json", JSON.stringify({ browser: page.context().browser()?.version(), viewport: page.viewportSize(), mode: info.project.name, renderer: "Chromium SwiftShader (software)", session }, null, 2) + "\n");
+  await writeFile("Docs/evidence/phase-2b/fallback/" + info.project.name + "-metrics.json", JSON.stringify({ browser: page.context().browser()?.version(), viewport: page.viewportSize(), mode: info.project.name, renderer: "Chromium SwiftShader (software)", session }, null, 2) + "\n");
   await page.getByText("Controls & session", { exact: true }).click();
-  await page.screenshot({ path: "Docs/evidence/" + info.project.name + "-hall.png" });
+  await page.screenshot({ path: "Docs/evidence/phase-2b/fallback/" + info.project.name + "-hall.png" });
   await page.getByRole("button", { name: "Text inspection alternative" }).click();
   const dialog = page.getByRole("dialog");
   await expect(dialog.getByRole("button", { name: /Complete orientation/ })).toBeFocused();
@@ -90,7 +91,15 @@ test("wall blocks movement, doorway clears, and camera can rotate and reset", as
   await page.getByTestId("scene").focus(); await page.keyboard.down("KeyD"); await page.waitForTimeout(500); await page.keyboard.up("KeyD");
   expect(await coordinate(page, "x")).toBeLessThan(3.6);
   await page.getByRole("button", { name: /Return to spawn/ }).click();
-  await moveUntil(page, "KeyW", async () => (await coordinate(page, "z")) < 0.2);
+  // Align inside the actual opening after each released key. A held-key poll
+  // can overshoot the narrow door while software rendering delays telemetry.
+  for(let attempt=0;attempt<50;attempt++){
+    const z=await coordinate(page,"z");if(Math.abs(z)<.55)break;
+    await page.getByTestId("scene").focus();
+    await page.keyboard.press(z>0?"KeyW":"KeyS",{delay:120});
+    await page.waitForTimeout(200);
+  }
+  expect(Math.abs(await coordinate(page,"z"))).toBeLessThan(.55);
   await moveUntil(page, "KeyD", async () => (await coordinate(page, "x")) > 5);
   const box = (await page.getByTestId("scene").boundingBox())!;
   await page.mouse.move(box.x + box.width * 0.6, box.y + box.height * 0.6);
@@ -102,7 +111,7 @@ test("wall blocks movement, doorway clears, and camera can rotate and reset", as
 test("failed environment load is truthful and retry recovers", async ({ page }) => {
   let failed = true;
   await page.route("**/simulator/hall.json", (route) => failed ? route.fulfill({ status: 503, body: "Unavailable" }) : route.continue());
-  await page.goto("/simulator"); await page.getByRole("button", { name: /Enter training hall/ }).click();
+  await page.goto("/simulator"); await page.getByLabel("Training environment").selectOption("hall"); await page.getByRole("button",{name:/Engineer.*Teal/}).click(); await page.getByRole("button", { name: /Enter training hall/ }).click();
   await expect(page.getByRole("alert").filter({ hasText: "could not be loaded" })).toBeVisible();
   failed = false;
   await page.getByRole("button", { name: "Retry scene" }).click();
@@ -147,6 +156,7 @@ test("unsupported graphics shows an alternative and never reports a loaded scene
     });
   });
   await page.goto("/simulator");
+  await page.getByLabel("Training environment").selectOption("hall");
   await page.getByRole("button", { name: /Enter training hall/ }).click();
   await expect(page.getByRole("alert").filter({ hasText: "3D graphics are unavailable" })).toBeVisible();
   await expect(page.getByTestId("telemetry")).toHaveCount(0);

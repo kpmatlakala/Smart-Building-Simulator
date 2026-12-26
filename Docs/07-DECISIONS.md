@@ -36,3 +36,16 @@ dependency. The full model loads only in the exercise view. Render on camera or
 viewport changes. Preserve the walkthrough while collision geometry and scale
 await validation. The PSU library in public/psu remains available for future
 asset selection. This exercise needs no external models, textures or fonts.
+
+## ADR-007: Walkable Study 01 with development characters
+**Status:** Implemented on feature/phase-2b-walkable-tdsa, pending review, 2026-12-26.
+**Decision:** Preserve source GLB/Blender and the archive. Generate separate metre-based
+collision proxies and apply one documented furnishing translation; add provisional
+ceiling/ground/guards. Keep the original hall and mannequins as explicit fallbacks.
+Use supplied male/female models only for owner-authorized non-commercial development
+while owned avatars are prepared. Bind existing clips by name and use local Draco.
+Keep pure fire rules unchanged and share their in-memory session through the
+simulator layout. Use the supplied TDSA red/neutral square-surface style direction.
+**Consequences:** Architectural corrections and commercial rights require review;
+physical Android profiling remains open. No new dependency, backend, LMS, live
+equipment or deployment is introduced. See [implementation](11-WALKABLE-TDSA.md).

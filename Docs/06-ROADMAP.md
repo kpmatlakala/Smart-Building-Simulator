@@ -1,10 +1,12 @@
 # Roadmap and delivery gates
 
-## V0.2 feature branch
+## Phase 2B feature branch
 
-Study 01 orbit view, device selection and both Phase 2 exercises are implemented.
-See [current state](02-CURRENT-STATE.md). The physical Android and performance
-gates below remain open. The original hall remains the walkable environment.
+Study 01 is now the primary walkable environment with animated review characters,
+derived collision and in-world access to both fire exercises. Original hall and
+mannequins remain fallbacks. See [implementation](11-WALKABLE-TDSA.md) and
+[current state](02-CURRENT-STATE.md). Physical Android, hardware performance,
+commercial asset rights and design approval gates remain open.
 
 ## Orientation precursor — V0.1
 

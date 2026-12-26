@@ -2,7 +2,7 @@
 
 ## Current delivery
 
-V0.2 adds the [Study 01 fire exercise](02-CURRENT-STATE.md) to the V0.1 orientation. See [walkthrough, verification and asset provenance](10-WALKTHROUGH.md). Broader LMS and equipment capabilities below remain planning material.
+Phase 2B adds the [walkable TDSA building and character system](11-WALKABLE-TDSA.md) to the orientation and Study 01 fire exercises. See [current state](02-CURRENT-STATE.md) and [review evidence](evidence/phase-2b/README.md). Broader LMS and equipment capabilities below remain planning material.
 
 
 Status: **planning / architecture baseline**, 2026-12-23. This is a living record, not a claim that LMS features exist.

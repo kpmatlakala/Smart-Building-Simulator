@@ -1,44 +1,46 @@
-# Current state — simulator V0.2
+# Current state: Phase 2B development prototype
 
-## Phase 2 branch
+**Implemented on feature/phase-2b-walkable-tdsa, pending review.** Based on
+68e708d (feature/phase-2-study-fire), including orientation PR #3 and fire PR #4.
+This is a stacked feature; no merge or deployment is included.
 
-At /simulator/fire, Study 01 loads from public/TDSA_FloorPlan_v0.3.
-Two selectable room markers and a keyboard-accessible device list drive the same
-fictional exercises. Alarm and fault inputs are independent. Acknowledge, clear
-the input and reset each simulated channel to finish. Rejected actions remain in
-the event log. Restart clears this in-memory session. Text mode works without WebGL.
-The model is an orbit view. Avatar navigation stays in the original hall.
+## Implemented
 
-## Implemented on feature/simulator-walkthrough
+- Next.js 16.5.3 / React 19.3.1 / TypeScript / Tailwind 4 / Three.js.
+- Primary walkable TDSA Study 01 environment, thirteen spaces, derived collision
+  proxies, guarded floor/spawn, camera obstruction and natural acceleration.
+- Supplied male/female animated review characters and actual 3D selection preview.
+- Original hall and articulated Engineer/Technician mannequins as fallbacks.
+- Keyboard/mouse and touch joystick/look/run, pause, resets, character selection.
+- In-world fictional MCP-01 and SD-02 prompts opening the existing deterministic
+  fire exercise; accessible device-list and standalone orbit/text exercise retained.
+- Shared in-memory fire state across simulator child routes; no backend or grade.
+- Loading/retry/error recovery, abort/disposal, adaptive quality and TDSA UI tokens.
+- Unit collision/scenario checks and desktop/touch browser verification.
 
-- Root Next.js 16.5.3 / React 19.3.1 / TypeScript / Tailwind CSS 4 application.
-- Homepage link and direct `/simulator` entry; client-loaded Three.js runtime.
-- Original training hall and two original articulated mannequins, selected before loading.
-- Named Idle / Walking / Running clips, crossfades and speed-scaled animation.
-- Capsule/octree collision, grounded spawn, bounds recovery, doorway and solid station.
-- Follow camera, drag rotation, wall shortening, reset view, return-to-spawn/reset.
-- Desktop controls, touch joystick and separate look input; pause/focus input clearing.
-- Fictional station inspection, completion/reset, accessible text alternative.
-- Explicit loading, failed-resource retry, and unsupported-graphics guidance.
-- Task/configuration/collision tests and desktop/touch browser checks.
+See [Phase 2B details](11-WALKABLE-TDSA.md) and
+[evidence](evidence/phase-2b/README.md) for exact results and limitations.
+The [V0.1 walkthrough](10-WALKTHROUGH.md) remains a historical fallback record.
 
-See [walkthrough](10-WALKTHROUGH.md) for exact verification and limitations.
-Status applies to this feature branch until its PR is merged.
+## Preserved inputs and scope
 
-## Preserved inputs
-
-- `_/PSU VR - Demo/`: unchanged Vite reference, source/assets/license.
-- Current TDSA floor plan, Blender/GLB study and Study 01 handoff.
-- Installed socket.io, gsap, nipplejs and zustand do not imply active integration.
-  The walkthrough needs no backend, global store or additional 3D framework.
+Original GLB/Blender, handoff and _/PSU VR - Demo/ remain unchanged. Runtime
+ceiling/ground/guard additions and a Reception coffee-table translation are
+separate documented study corrections, not a redesign of source walls/doors.
+The owner authorized the supplied Ready Player Me models for non-commercial
+development while original characters are prepared. Commercial clearance is
+not established. Installed Socket.IO, GSAP, NippleJS and Zustand do not imply
+active multiplayer, animation or global-state integration.
 
 ## Proposed / not implemented
 
-Study 01 avatar navigation, realistic equipment, approved device locations, assessments, LMS, enrolments, authentication, persistence,
-multiplayer, production integration and VR.
+Owned technical/PPE characters, realistic equipment models, approved device
+locations, formal assessment, LMS/enrolments/authentication/persistence,
+multiplayer, instructor sessions, production integrations and VR.
 
-## Unverified / remaining risks
+## Unverified
 
-Physical Android performance and usability, production readiness, external asset
-reuse clearance, measured TDSA building scale/doors/collision, and SME curriculum
-approval. This orientation makes no accreditation or compliance claim.
+Physical Android GPU performance, thermals and usability; hardware desktop
+frame-rate targets; commercial asset rights; surveyed building dimensions,
+architectural corrections and SME curriculum approval. All equipment and zones
+remain explicitly fictional; there is no accreditation or compliance claim.

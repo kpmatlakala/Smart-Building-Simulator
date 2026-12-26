@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { advance, devices, nextAction, start, trigger, type Device, type State } from "./scenario";
 import type { mountStudy } from "./study";
 import s from "./fire.module.css";
+import { useFireSession } from "./session";
 
 type Selection = { selected: Device; select: (d: Device) => void; state: State };
 
@@ -39,8 +40,7 @@ function Study({ selected, select, state, retry }: Selection & { retry: () => vo
 }
 
 export default function FireLab() {
-  const [selected, select] = useState<Device>(devices[0]);
-  const [state, update] = useState(start);
+  const {selected,select,state,update}=useFireSession();
   const [attempt, retry] = useState(0);
   const [showModel, toggle] = useState(true);
   const stage = state.stages[selected.id];

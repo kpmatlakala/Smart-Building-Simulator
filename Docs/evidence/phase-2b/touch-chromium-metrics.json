@@ -1,0 +1,17 @@
+{
+  "project": "touch-chromium",
+  "browser": "161.0.8219.4",
+  "viewport": {
+    "width": 412,
+    "height": 839
+  },
+  "timing": {
+    "fps": 15.978269553426385,
+    "seconds": 5.0067999999940405
+  },
+  "renderScale": "0.75",
+  "shadows": "false",
+  "renderer": "Chromium SwiftShader software rendering; not a physical device benchmark",
+  "drawCalls": "53",
+  "triangles": "30914"
+}

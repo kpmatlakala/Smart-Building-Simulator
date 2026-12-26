@@ -1,8 +1,8 @@
-# Proposed architecture (not yet implemented)
+# Architecture: implemented simulator and proposed platform
 
-## Implemented orientation boundary
+## Implemented simulator boundary
 
-The single-player orientation lives in src/features/simulator. Its UI, Three.js runtime, original world/avatar builders, capsule physics and pure task rules are separate. It has no backend, accounts or assessment scoring. See [walkthrough](10-WALKTHROUGH.md). The larger platform architecture below remains Proposed.
+The single-player controller/UI lives in src/features/simulator. Character assets/animation/preview, environment adaptation/room bounds and interaction selection have separate feature modules. A shared /simulator layout provider connects the walking panel and standalone fire view to the unchanged pure scenario rules. Rendering is not simulation state. No backend, accounts or assessment scoring exists. See [Phase 2B](11-WALKABLE-TDSA.md). The larger platform architecture below remains Proposed.
 
 
 ```text

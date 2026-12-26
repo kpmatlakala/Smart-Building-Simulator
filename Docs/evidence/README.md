@@ -57,3 +57,5 @@ Raw session observations: [desktop](desktop-chromium-metrics.json), [touch](touc
 - Physical Android, other browsers, real equipment, LMS, multiplayer, persistence and deployment were not verified or implemented.
 
 See [walkthrough and conversion checklist](../10-WALKTHROUGH.md).
+
+Current Phase 2B building/characters: [review evidence](phase-2b/README.md). Earlier captures above remain the historical orientation record.

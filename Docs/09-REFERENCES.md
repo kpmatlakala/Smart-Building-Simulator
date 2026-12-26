@@ -2,7 +2,7 @@
 
 ## Internal repository references
 - Root `README.md` and `notes` describe the current stack and early workflow.
-- `public/TDSA - Floor Plan v0.3 and 3D Study 01/`: current building-design inputs.
+- `public/TDSA_FloorPlan_v0.3/`: current building-design inputs.
 - `_/PSU VR - Demo/`: preserved prototype; inspect its license and all third-party asset licenses before reuse.
 - Root `AGENTS.md`: generated Next.js-specific instructions plus project collaboration guidance.
 
@@ -19,4 +19,4 @@
 Do not claim accreditation, curriculum alignment, compliance or ownership of third-party assets without evidence.
 
 ## V0.1 component provenance
-See [walkthrough asset register](10-WALKTHROUGH.md#asset-provenance-and-clearance) for the archive inspection and original fallback decisions. The active application does not load archived environment, character, texture or animation assets.
+See [walkthrough asset register](10-WALKTHROUGH.md#asset-provenance-and-clearance) for the archive inspection and original fallback decisions. That V0.1 fallback did not load archived characters. Phase 2B now loads only the supplied male/female character GLBs and local decoder for owner-authorized non-commercial development; see [current asset register](11-WALKABLE-TDSA.md#assets-and-provenance). The archived environment remains unused.
