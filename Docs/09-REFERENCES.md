@@ -17,3 +17,6 @@
 4. Third-party projects/articles as inspiration, subject to license and verification.
 
 Do not claim accreditation, curriculum alignment, compliance or ownership of third-party assets without evidence.
+
+## V0.1 component provenance
+See [walkthrough asset register](10-WALKTHROUGH.md#asset-provenance-and-clearance) for the archive inspection and original fallback decisions. The active application does not load archived environment, character, texture or animation assets.

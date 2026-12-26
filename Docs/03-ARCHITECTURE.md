@@ -1,5 +1,10 @@
 # Proposed architecture (not yet implemented)
 
+## Implemented orientation boundary
+
+The single-player orientation lives in src/features/simulator. Its UI, Three.js runtime, original world/avatar builders, capsule physics and pure task rules are separate. It has no backend, accounts or assessment scoring. See [walkthrough](10-WALKTHROUGH.md). The larger platform architecture below remains Proposed.
+
+
 ```text
 Browser (desktop / Android)
   ├─ Next.js App Router: course UX, instructor UX, learner dashboards
