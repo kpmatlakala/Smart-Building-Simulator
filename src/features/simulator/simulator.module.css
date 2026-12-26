@@ -102,3 +102,4 @@
  .dialog { padding:25px; } .dialog h2 { font-size:25px; }
 }
 @media (prefers-reduced-motion:reduce) { .shell * { scroll-behavior:auto; } }
+.fireLink { display:inline-block; padding:12px 0; font-weight:bold; text-decoration:underline; color:#086b64; }

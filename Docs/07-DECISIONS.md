@@ -26,3 +26,13 @@ Auth, database, storage, hosting, analytics, R3F adoption, external LMS protocol
 **Status:** Implemented on feature/simulator-walkthrough, 2026-12-26.
 **Decision:** Deliver a browser-only orientation first. Use original primitive hall/mannequins while component-level asset clearance is unverified; keep the archive intact. Use existing Three.js with capsule/octree collisions and pure in-memory task rules. No R3F, backend or global store is needed. Node tests cover task/physics; Playwright covers desktop/touch walkthroughs.
 **Consequences:** No realistic equipment, grades, authentication, persistence or multiplayer in V0.1. Study 01 conversion and physical Android checks remain next.
+
+
+## ADR-006 — Study 01 exercise view
+Use the supplied GLB and the Reception and Server room label points from the
+Study 01 handoff. Device IDs, zones and per-device panel behaviour are fictional.
+The controller in src/features/fire/scenario.ts has no clock, renderer or network
+dependency. The full model loads only in the exercise view. Render on camera or
+viewport changes. Preserve the walkthrough while collision geometry and scale
+await validation. The PSU library in public/psu remains available for future
+asset selection. This exercise needs no external models, textures or fonts.
