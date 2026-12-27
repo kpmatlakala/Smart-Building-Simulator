@@ -1,87 +1,89 @@
-# Smart Building Simulator
+# TDSA Smart Building Simulator
 
-A new Next.js foundation for a 3D smart-building simulator. The repository
-preserves the earlier PSU VR prototype for reference while the new application
-is developed from the supplied TDSA floor plan and 3D study.
+A Next.js / React / TypeScript / Three.js technical training prototype.
+**Phase 2B** adds the walkable TDSA Study 01 building to the orientation and
+fictional fire exercises. This feature branch is pending review, not deployed.
 
-## Current status
+## Implemented
 
-The root application is a Next.js App Router project with a branded starter
-page. The production build passes. Three.js rendering, building interaction,
-simulation behavior, and multiplayer features have not yet been migrated or
-implemented in the new application.
+- Real animated male/female character previews, walking/running/idle and selection.
+- Main entrance spawn, thirteen named spaces, capsule collision, furniture and
+  camera obstruction handling, keyboard/mouse and touch controls.
+- In-world MCP-01 Reception and SD-02 Server room interactions, sharing the
+  existing deterministic fire exercise with /simulator/fire and its device list.
+- Pause/reset/character change, loading/retry, original hall/mannequin fallbacks
+  and accessible text alternatives. Progress lasts only for the browser visit.
+- Shared red/neutral engineering UI tokens and square surfaces.
 
-The previous Vite/Three.js/Express/Socket.IO application and its original
-assets are preserved under [`_/PSU VR - Demo/`](./_/PSU%20VR%20-%20Demo/).
-Use that implementation as a behavioral and technical reference; it is not
-part of the root Next.js app's runtime.
-
-## Technology
-
-- Next.js 16 App Router and React 19
-- TypeScript and Tailwind CSS 4
-- Three.js for planned 3D rendering
-- Socket.IO for planned real-time communication
-- GSAP for planned animation
-- NippleJS for planned touch controls
-- Zustand for shared client state if needed
-- Blender source files and GLB exports for 3D assets
-
-## Building design inputs
-
-The current floor plan and 3D study are in
-[`public/TDSA - Floor Plan v0.3 and 3D Study 01/`](./public/TDSA%20-%20Floor%20Plan%20v0.3%20and%203D%20Study%2001/).
-The directory includes the floor plan as PDF, SVG, and PNG, the Blender source,
-a GLB export, and preview images. These are design inputs; the GLB has not yet
-been integrated into the Next.js page.
+The supplied Ready Player Me characters are used only for owner-authorized
+non-commercial development review while original characters are prepared.
+See [implementation, assets and architectural corrections](Docs/11-WALKABLE-TDSA.md).
+The source building and archived Vite reference remain unchanged.
 
 ## Run locally
 
-Requires Node.js 20.9 or later.
+Use Node.js **22.20 or later** (tests use TypeScript stripping).
 
-```bash
-npm ci
-npm run dev
-```
+    npm ci
+    npm run dev
 
-Open [http://localhost:3000](http://localhost:3000).
+Open http://localhost:3000/simulator. No environment variables or backend are
+required. WebGL 2 is required for 3D; text orientation and the fire device-list
+alternative work independently. A clean build downloads the existing Geist fonts.
 
-Useful checks:
+## Verify
 
-```bash
-npm run lint
-npm run build
-```
+    npm run lint
+    npm run typecheck
+    npm test
+    npm run build
+    npx playwright install chromium
+    npm run test:browser
+
+Build first. Browser checks own a production server on loopback port **3106**
+(the port must be free) and use Chromium desktop and Pixel 7 touch emulation.
+They do not establish physical Android performance. The full keyboard tour
+takes several minutes on software rendering. Reports are ignored; review
+screenshots and recorded results are in [Phase 2B evidence](Docs/evidence/phase-2b/README.md).
+
+Regenerate reviewed runtime collision data after changing the source:
+
+    node scripts/build-tdsa-runtime.mjs
+
+Then inspect the diff and rerun all checks. Do not assume source room anchors
+are safe standing points or collision boundaries.
+
+## Controls
+
+| Desktop | Touch / interface |
+| --- | --- |
+| WASD / arrows: move | Left virtual joystick: move |
+| Shift: run | Run toggle |
+| Mouse drag: rotate camera | Drag scene separately to look |
+| E: inspect nearby visible object | Inspect button |
+| Tab: leave canvas | Device list offers navigation-free exercises |
+| Pause menu | Resume, reset camera/position, change character, exit |
+
+Reset position also resets orientation; it preserves the fire exercise.
+Restart exercise resets fire progress. Reload ends the in-memory session.
 
 ## Repository layout
 
-```text
-src/app/                         Next.js application
-public/                          Public assets and current design inputs
-_/PSU VR - Demo/                 Preserved Vite/Three.js prototype
-_/TDSA - Floor Plan v0.3.zip     Original design-input archive
-notes                            Initial technology and workflow notes
-```
+- src/app/: Next.js routes and shared simulator session layout.
+- src/features/simulator/: UI, input, physics and orientation rules.
+- src/features/characters/: registry, local asset loading, animation and preview.
+- src/features/environment/: room registry and Study 01 runtime adapter.
+- src/features/interactions/: proximity/visibility interaction registry.
+- src/features/fire/: existing deterministic alarm/fault rules and exercise UIs.
+- public/simulator/: original hall and generated TDSA runtime configuration.
+- public/TDSA_FloorPlan_v0.3/: preserved architectural source inputs.
+- public/psu/: supplied reference assets; only selected character/decoder assets load.
+- _/PSU VR - Demo/: preserved reference, not the active app.
+- Docs/: current state, verification, decisions and future proposals.
 
-## Work completed so far
+## Release boundaries
 
-- Created a separate Next.js application and moved it to the repository root.
-- Added TypeScript, App Router, Tailwind CSS, lint, build, and start scripts.
-- Added Three.js, Socket.IO, GSAP, NippleJS, and Zustand dependencies for the
-  planned migration.
-- Replaced the default starter page with Smart Building Simulator branding and
-  updated page metadata.
-- Preserved the original PSU VR Vite application and its assets under `_`.
-- Added the TDSA floor plan and 3D study files as the initial building-design
-  reference.
-- Verified that `npm run build` succeeds.
-
-## Suggested next steps
-
-1. Review the floor plan and agree on the simulator's first building scenario.
-2. Load the GLB in a client-only Three.js component and validate scale,
-   orientation, materials, and camera controls.
-3. Define the first simulation features and their observable outcomes.
-4. Add building systems and controls incrementally, then decide which features
-   need persistence or multiplayer.
-5. Add focused tests and runtime checks as behaviors are implemented.
+LMS, authentication, persistence, formal assessment/certification, multiplayer,
+VR and live BMS connections remain **Proposed**. Commercial character clearance,
+architectural approval and physical-device validation remain outstanding.
+There is no accreditation, installation-compliance or production-readiness claim.

@@ -1,5 +1,24 @@
 # Roadmap and delivery gates
 
+## Phase 2B feature branch
+
+Study 01 is now the primary walkable environment with animated review characters,
+derived collision and in-world access to both fire exercises. Original hall and
+mannequins remain fallbacks. See [implementation](11-WALKABLE-TDSA.md) and
+[current state](02-CURRENT-STATE.md). Physical Android, hardware performance,
+commercial asset rights and design approval gates remain open.
+
+## Next work on the walkable building
+
+- **Phase 2B.1 · Indoor navigation.** Compare camera and inspection views before changing room dimensions. Record desktop and touch results.
+- **Phase 2C · First LMS lesson.** Build [00.01, What is a BMS?](12-BMS-LEARNING-PATH.md) with a briefing, read-only overview, alarm and fault comparison, accessible alternative, feedback and return to the course. Verify the same completion rule on both paths.
+- **Phase 2D · Equipment.** Add reviewed devices and interactions for Fire & Security lessons. Use the Installer module map to prioritise content before Phase 3 persistence and assessment.
+
+## Orientation precursor — V0.1
+
+Implemented on the feature branch: original training hall/mannequins, third-person controls, collision, one fictional orientation station and text alternative. External reference assets await clearance. This precedes Phase 1 equipment selection; it does not close that milestone. Next: validate Study 01 dimensions/collision and physical Android behaviour using the [conversion checklist](10-WALKTHROUGH.md#study-01--tdsa-building-conversion-checklist--proposed).
+
+
 ## Phase 0 — baseline (this PR)
 Document existing assets, boundaries, agent rules, risks and product decisions. No new LMS functionality claimed.
 

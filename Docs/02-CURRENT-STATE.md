@@ -1,18 +1,46 @@
-# Repository audit — 2026-12-23
+# Current state: Phase 2B development prototype
 
-## Implemented / present on main
-- Next.js 16.5.3 App Router, React 19.3.1, TypeScript, Tailwind CSS 4, branded starter page.
-- Dependencies: three, socket.io/server and client, gsap, nipplejs, zustand. Installed dependency **does not** mean integrated functionality.
-- Current design inputs: `public/TDSA - Floor Plan v0.3 and 3D Study 01/` (PDF, SVG, PNG, Blender, GLB and preview).
-- Legacy prototype retained in `_/PSU VR - Demo/` (Vite, Three.js, Express, Socket.IO, navigation and avatar implementation). **Reference only**, not current Next.js runtime.
-- Existing root `AGENTS.md` contains Next.js-generated agent guidance; preserve that guidance.
+**Implemented on feature/phase-2b-walkable-tdsa, pending review.** Based on
+68e708d (feature/phase-2-study-fire), including orientation PR #3 and fire PR #4.
+This is a stacked feature; no merge or deployment is included.
 
-## Not yet implemented in current app (per README and repo inspection)
-3D scene loading, building-system interactions, deterministic fault simulation, LMS, enrolments, authentication, assessment persistence, multiplayer and production integration.
+## Implemented
 
-## Risks and follow-ups
-- The README reports a successful production build, but this documentation-only change does not rerun the build.
-- Review third-party licensing of legacy assets, fonts, music, textures and source before reuse.
-- Large GLB/Blender files warrant asset size/performance and Git LFS strategy.
-- Do not copy legacy server code into Next.js without examining server/runtime deployment constraints.
-- Verify detector positions and scenario fidelity against approved training material and qualified subject-matter experts.
+- Next.js 16.5.3 / React 19.3.1 / TypeScript / Tailwind 4 / Three.js.
+- Primary walkable TDSA Study 01 environment, thirteen spaces, derived collision
+  proxies, guarded floor/spawn, camera obstruction and natural acceleration.
+- Supplied male/female animated review characters and actual 3D selection preview.
+- Original hall and articulated Engineer/Technician mannequins as fallbacks.
+- Keyboard/mouse and touch joystick/look/run, pause, resets, character selection.
+- In-world fictional MCP-01 and SD-02 prompts opening the existing deterministic
+  fire exercise; accessible device-list and standalone orbit/text exercise retained.
+- Shared in-memory fire state across simulator child routes; no backend or grade.
+- Loading/retry/error recovery, abort/disposal, adaptive quality and TDSA UI tokens.
+- Unit collision/scenario checks and desktop/touch browser verification.
+
+See [Phase 2B details](11-WALKABLE-TDSA.md) and
+[evidence](evidence/phase-2b/README.md) for exact results and limitations.
+The [V0.1 walkthrough](10-WALKTHROUGH.md) remains a historical fallback record.
+
+## Preserved inputs and scope
+
+Original GLB/Blender, handoff and _/PSU VR - Demo/ remain unchanged. Runtime
+ceiling/ground/guard additions and a Reception coffee-table translation are
+separate documented study corrections, not a redesign of source walls/doors.
+The owner authorized the supplied Ready Player Me models for non-commercial
+development while original characters are prepared. Commercial clearance is
+not established. Installed Socket.IO, GSAP, NippleJS and Zustand do not imply
+active multiplayer, animation or global-state integration.
+
+## Proposed / not implemented
+
+Owned technical/PPE characters, realistic equipment models, approved device
+locations, formal assessment, LMS/enrolments/authentication/persistence,
+multiplayer, instructor sessions, production integrations and VR.
+
+## Unverified
+
+Physical Android GPU performance, thermals and usability; hardware desktop
+frame-rate targets; commercial asset rights; surveyed building dimensions,
+architectural corrections and SME curriculum approval. All equipment and zones
+remain explicitly fictional; there is no accreditation or compliance claim.

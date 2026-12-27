@@ -1,0 +1,10 @@
+{
+  "browser": "161.0.8219.4",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "mode": "desktop-chromium",
+  "renderer": "Chromium SwiftShader (software)",
+  "session": "Controls & session\n\nWASD / arrows · Move\nShift · Run\nMouse drag / right-side touch drag · Look\nE / Inspect · Interact\nTouch stick · Move\n\nSelected: engineer\nLoaded in 0.13 s\nIdle · 12 fps\n\nSimulated orientation; no real equipment or assessed result."
+}

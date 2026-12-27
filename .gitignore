@@ -42,3 +42,7 @@ next-env.d.ts
 
 # Blender backup files
 *.blend1
+
+# Local browser verification artifacts
+/test-results/
+/playwright-report/
