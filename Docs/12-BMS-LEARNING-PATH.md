@@ -48,6 +48,24 @@ Future BMS streams may cover solar and energy, water, HVAC and air quality, and 
 
 Programmes 00 and 01 are TDSA introductions. Their numbering is local. They carry no assumed qualification credits or official entry requirements.
 
+## Fire alarm course catalogue and recommended order
+
+After the introductions, show five course options under **BMS → Fire & Security → Fire Detection and Alarm Systems**. For learners exploring one role at a time, TDSA recommends the first four in the order below. Show the full Technician route alongside them from the start. All five SAQA records are at NQF level 5.
+
+| Suggested order | Fire Alarm course | SAQA record | Credits | Proposed simulator emphasis |
+| --- | --- | --- | ---: | --- |
+| 1 · Pilot | Installer | [121931](https://allqs.saqa.org.za/showQualification.php?id=121931) | 55 | Read a job brief, identify components and record installation work. |
+| 2 | Maintainer | [121932](https://allqs.saqa.org.za/showQualification.php?id=121932) | 32 | Inspect an existing system and document a fault. |
+| 3 | Commissioner | [121934](https://allqs.saqa.org.za/showQualification.php?id=121934) | 32 | Compare simulated test results with the expected response. |
+| 4 | Designer | [121935](https://allqs.saqa.org.za/showQualification.php?id=121935) | 32 | Review a building plan and explain design choices. |
+| 5 · Full qualification | Technician | [121928](https://allqs.saqa.org.za/showQualification.php?id=121928) | 150 | Integrate installation, maintenance, commissioning and design in one building case. |
+
+**Learner guidance.** Start with installation to understand the equipment. Maintenance introduces faults, commissioning checks the system as a whole, and design draws on those observations. Experienced learners can select the role relevant to their work. Learners seeking the full qualification can explore Technician directly, subject to its entry requirements.
+
+**LMS behaviour.** Label the first four as part-qualifications and Technician as their parent qualification. Use “Recommended next” links without locking enrolment behind the previous course. Keep each route’s requirements and completion records separate. Never issue a Technician award automatically after four completions.
+
+**Credit reconciliation.** The four published totals add to 151. The Technician record specifies 150. SAQA lists 12 work experience credits for design in Designer and 11 in Technician. Use each record’s own totals and confirm recognition and credit transfer with QCTO or SASSETA before applying any equivalence. The order above is TDSA guidance, not a prescribed prerequisite chain.
+
 ### 02 · Fire Alarm Installer pilot
 
 [SAQA 121931](https://allqs.saqa.org.za/showQualification.php?id=121931) is an occupational part-qualification at NQF level 5 with 55 credits. Curriculum code `672107-001-00-01`. Parent qualification [Fire Alarm Technician, SAQA 121928](https://allqs.saqa.org.za/showQualification.php?id=121928).
