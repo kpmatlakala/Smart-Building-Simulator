@@ -7,6 +7,10 @@ Phase 2B adds the [walkable TDSA building and character system](11-WALKABLE-TDSA
 
 Status: **planning / architecture baseline**, 2026-12-23. This is a living record, not a claim that LMS features exist.
 
+## Learning direction
+
+Start with the [BMS learning path and first simulator lesson](12-BMS-LEARNING-PATH.md). TDSA introduces BMS, then Fire & Security, followed by fire detection and the Fire Alarm Installer pilot.
+
 ## Read first
 1. [Project charter](01-PROJECT-CHARTER.md)
 2. [Current-state audit](02-CURRENT-STATE.md)

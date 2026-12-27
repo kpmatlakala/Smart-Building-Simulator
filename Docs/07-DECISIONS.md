@@ -49,3 +49,7 @@ simulator layout. Use the supplied TDSA red/neutral square-surface style directi
 **Consequences:** Architectural corrections and commercial rights require review;
 physical Android profiling remains open. No new dependency, backend, LMS, live
 equipment or deployment is introduced. See [implementation](11-WALKABLE-TDSA.md).
+
+## ADR-008 — Organise simulation activities around the BMS curriculum
+
+**Accepted direction, 27 December 2026.** BMS is the department. Fire & Security is the first specialisation and Fire Alarm Installer the pilot part-qualification. The [learning path](12-BMS-LEARNING-PATH.md) starts with TDSA introductory lessons. Courses reuse the building through lesson-specific activities. Record exploration, practice, assessed attempts and workplace evidence separately. The LMS remains proposed.
