@@ -66,7 +66,7 @@ After the introductions, show five course options under **BMS → Fire & Securit
 
 **Credit reconciliation.** The four published totals add to 151. The Technician record specifies 150. SAQA lists 12 work experience credits for design in Designer and 11 in Technician. Use each record’s own totals and confirm recognition and credit transfer with QCTO or SASSETA before applying any equivalence. The order above is TDSA guidance, not a prescribed prerequisite chain.
 
-### 02 · Fire Alarm Installer pilot
+## Pilot module map · Fire Alarm Installer
 
 [SAQA 121931](https://allqs.saqa.org.za/showQualification.php?id=121931) is an occupational part-qualification at NQF level 5 with 55 credits. Curriculum code `672107-001-00-01`. Parent qualification [Fire Alarm Technician, SAQA 121928](https://allqs.saqa.org.za/showQualification.php?id=121928).
 
