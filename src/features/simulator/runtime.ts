@@ -1,23 +1,28 @@
 import {
-  ACESFilmicToneMapping, Color, DirectionalLight, HemisphereLight, Mesh,
+  ACESFilmicToneMapping, Color, DirectionalLight, HemisphereLight,
   PerspectiveCamera, Scene, Vector3, WebGLRenderer,
 } from "three";
-import { createAvatar } from "./avatar";
+import { loadCharacter, type Character } from "../characters/character";
+import { loadTdsaWorld } from "../environment/tdsa-world";
+import { roomAt } from "../environment/rooms";
+import { interactionsFor, nearestInteraction } from "../interactions/registry";
+import { disposeObject } from "../characters/assets";
 import { createWorld } from "./world";
 import { cameraDistance, CharacterController, hasLineOfSight } from "./physics";
 import { canInspect } from "./task";
-import { parseEnvironment, type AvatarId, type EnvironmentConfig } from "./config";
+import { parseEnvironment, type AvatarId, type EnvironmentConfig, type EnvironmentId } from "./config";
 
 export type Snapshot = {
   position: [number, number, number]; animation: string; eligible: boolean;
   distance: number; fps: number; grounded: boolean;
+  location?:string;interactionId?:string;interactionLabel?:string;drawCalls?:number;triangles?:number;renderScale?:number;shadows?:boolean;characterSource?:string;
 };
 type Callbacks = {
   progress: (value: number) => void;
   ready: (seconds: number) => void;
   error: (message: string) => void;
   snapshot: (state: Snapshot) => void;
-  inspect: () => void;
+  inspect: (id?:string) => void;
 };
 export type Runtime = {
   setMove: (x: number, y: number) => void;
@@ -26,29 +31,17 @@ export type Runtime = {
   reset: () => void; resetView: () => void; dispose: () => void;
 };
 
-function disposeScene(scene: Scene) {
-  const textures = new Set<import("three").Texture>();
-  scene.traverse((object) => {
-    if (!(object instanceof Mesh)) return;
-    object.geometry.dispose();
-    for (const material of Array.isArray(object.material) ? object.material : [object.material]) {
-      for (const value of Object.values(material)) {
-        if (value && typeof value === "object" && "isTexture" in value) textures.add(value as import("three").Texture);
-      }
-      material.dispose();
-    }
-  });
-  textures.forEach((texture) => texture.dispose());
-}
+function disposeScene(scene:Scene){disposeObject(scene);}
 
-export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb: Callbacks): Runtime {
+export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb: Callbacks, environment:EnvironmentId="tdsa"): Runtime {
   let renderer: WebGLRenderer | undefined, disposed = false, frame = 0;
   let character: CharacterController | undefined;
-  let avatar: ReturnType<typeof createAvatar> | undefined;
+  let avatar: Character | undefined;
   let paused = false, running = false, moveX = 0, moveY = 0;
   let yaw = 0, pitch = 0.23, lastTime = 0, reportTime = 0;
   let config: EnvironmentConfig;
   let eligible = false;
+  let activeInteraction:string|undefined;
   const keys = new Set<string>();
   const abort = new AbortController();
   const scene = new Scene();
@@ -70,7 +63,7 @@ export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb:
   const runtime: Runtime = {
     setMove(x, y) { moveX = x; moveY = y; },
     setRun(value) { running = value; },
-    setPaused(value) { paused = value; clear(); lastTime = 0; },
+    setPaused(value) { paused = value; clear(); character?.velocity.set(0,0,0); lastTime = 0; },
     reset() { clear(); character?.reset(); resetView(); },
     resetView,
     dispose() {
@@ -86,7 +79,7 @@ export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb:
   on("keydown", (event) => {
     if (event.ctrlKey || event.altKey || event.metaKey || document.activeElement?.closest("button, a, input, textarea, select, summary, [role=dialog]")) return;
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Space"].includes(event.code)) event.preventDefault();
-    if (event.code === "KeyE" && !event.repeat && !paused) cb.inspect();
+    if (event.code === "KeyE" && !event.repeat && !paused) cb.inspect(activeInteraction);
     keys.add(event.code);
   });
   on("keyup", (event) => keys.delete(event.code));
@@ -126,25 +119,35 @@ export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb:
       renderer = new WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, matchMedia("(pointer: coarse)").matches ? 1.5 : 2));
       renderer.toneMapping = ACESFilmicToneMapping;
-      const response = await fetch("/simulator/hall.json", { signal: abort.signal, cache: "no-cache" });
+      const response = await fetch("/simulator/"+environment+".json", { signal: abort.signal, cache: "no-cache" });
       if (!response.ok) throw new Error("The training hall could not be loaded (" + response.status + ").");
       config = parseEnvironment(await response.json());
+      camera.fov=config.source==="tdsa"?68:55;camera.updateProjectionMatrix();
 
       if (disposed) return;
       cb.progress(35);
-      const world = createWorld(config); scene.add(world.root);
+      const world = environment==="tdsa" ? await loadTdsaWorld(config,abort.signal,n=>cb.progress(20+n*30)) : createWorld(config);
+      if(disposed){disposeObject(world.root);return;}
+      scene.add(world.root);
       character = new CharacterController(world.octree, config);
       cb.progress(65);
-      avatar = createAvatar(avatarId); scene.add(avatar.root);
+      avatar = await loadCharacter(avatarId,abort.signal,n=>cb.progress(55+n*35));
+      if(disposed){avatar.dispose();const detached=new Scene();detached.add(avatar.root);disposeScene(detached);return;}
+      avatar.root.rotation.y=Math.PI;
+      scene.add(avatar.root);
       scene.background = new Color(0xc2dbdf);
-      scene.add(new HemisphereLight(0xe8f7ff, 0x657071, 2.6));
+      scene.add(new HemisphereLight(0xe8f7ff, 0x657071, 2.4));
       const sun = new DirectionalLight(0xffefdc, 3); sun.position.set(-5, 12, 8); scene.add(sun);
+      renderer.shadowMap.enabled=!matchMedia("(pointer: coarse)").matches;sun.castShadow=true;
+      sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-10,right:10,top:12,bottom:-12,near:.1,far:40});sun.shadow.bias=-.0005;
       resetView();
       const rect = canvas.getBoundingClientRect();
       renderer.setSize(rect.width, rect.height, false);
       camera.aspect = rect.width / Math.max(rect.height, 1); camera.updateProjectionMatrix();
       cb.progress(100); cb.ready((performance.now() - startTime) / 1000);
-      const station = new Vector3(...config.station.position).add(new Vector3(0, 1.2, 0.36));
+      const interactions=interactionsFor(config);
+      let qualityTime=0,qualityFrames=0;
+      const desiredFPS=matchMedia("(pointer: coarse)").matches?30:60;
 
       const tick = (now: number) => {
         if (disposed) return;
@@ -163,7 +166,7 @@ export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb:
         if (active) character.step(direction.x, direction.z, run, dt);
         const actualSpeed = dt > 0 ? Math.hypot(character.feet.x - previous.x, character.feet.z - previous.z) / dt : 0;
         const animation = active && actualSpeed > 0.12 ? run ? "Running" : "Walking" : "Idle";
-        avatar.animate(animation, animation === "Idle" ? 1 : Math.min(1.5, actualSpeed / (run ? 4.5 : 2.4)));
+        avatar.animate(animation, animation === "Idle" ? 1 : Math.min(1.5, actualSpeed / (config.movement?(run?config.movement.runSpeed:config.movement.walkSpeed):(run ? 4.5 : 2.4))));
         if (active) avatar.mixer.update(dt);
         avatar.root.position.copy(character.feet);
         if (actualSpeed > 0.12) {
@@ -181,12 +184,17 @@ export function createRuntime(canvas: HTMLCanvasElement, avatarId: AvatarId, cb:
         else camera.position.lerp(desired, 1 - Math.exp(-10 * dt));
         camera.lookAt(target);
         avatar.root.visible = camera.position.distanceTo(target) > 0.7;
-        const distance = Math.hypot(character.feet.x - station.x, character.feet.z - station.z);
-        const nextEligible = canInspect(distance, hasLineOfSight(world.octree, target, station), config.station.range);
+        const distanceTo=(item:typeof interactions[number])=>Math.hypot(character!.feet.x-item.point[0],character!.feet.z-item.point[2]);
+        const nearby=nearestInteraction(interactions,distanceTo,item=>hasLineOfSight(world.octree,target,new Vector3(...item.point)));
+        const nearest=nearby??interactions.slice().sort((a,b)=>distanceTo(a)-distanceTo(b))[0];
+        const distance=distanceTo(nearest);
+        const nextEligible=canInspect(distance,Boolean(nearby),nearest.range);activeInteraction=nearby?.id;
         if (now - reportTime > 150 || eligible !== nextEligible) {
           eligible = nextEligible; reportTime = now;
-          cb.snapshot({ position: character.feet.toArray() as [number, number, number], animation, eligible, distance, fps: elapsed ? Math.round(1 / elapsed) : 0, grounded: character.grounded });
+          cb.snapshot({ position: character.feet.toArray() as [number, number, number], animation, eligible, distance, fps: elapsed ? Math.round(1 / elapsed) : 0, grounded: character.grounded, location:config.source==="tdsa"?(roomAt(character.feet.x,character.feet.z)?.label??(character.feet.z>8.4?"Main entrance":"TDSA grounds")):"Training hall",interactionId:nearby?.id,interactionLabel:nearest.label,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,renderScale:renderer.getPixelRatio(),shadows:renderer.shadowMap.enabled,characterSource:avatar.provenance });
         }
+        qualityTime+=elapsed;qualityFrames++;
+        if(qualityTime>3){if(qualityFrames/qualityTime<desiredFPS*.7){renderer.setPixelRatio(Math.max(.75,renderer.getPixelRatio()*.8));if(renderer.shadowMap.enabled){renderer.shadowMap.enabled=false;scene.traverse(item=>{if("material" in item)for(const material of [(item as import("three").Mesh).material].flat())material.needsUpdate=true;});}}qualityTime=0;qualityFrames=0;}
         renderer.render(scene, camera);
         frame = requestAnimationFrame(tick);
       };

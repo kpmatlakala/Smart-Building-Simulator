@@ -26,3 +26,30 @@ Auth, database, storage, hosting, analytics, R3F adoption, external LMS protocol
 **Status:** Implemented on feature/simulator-walkthrough, 2026-12-26.
 **Decision:** Deliver a browser-only orientation first. Use original primitive hall/mannequins while component-level asset clearance is unverified; keep the archive intact. Use existing Three.js with capsule/octree collisions and pure in-memory task rules. No R3F, backend or global store is needed. Node tests cover task/physics; Playwright covers desktop/touch walkthroughs.
 **Consequences:** No realistic equipment, grades, authentication, persistence or multiplayer in V0.1. Study 01 conversion and physical Android checks remain next.
+
+
+## ADR-006 — Study 01 exercise view
+Use the supplied GLB and the Reception and Server room label points from the
+Study 01 handoff. Device IDs, zones and per-device panel behaviour are fictional.
+The controller in src/features/fire/scenario.ts has no clock, renderer or network
+dependency. The full model loads only in the exercise view. Render on camera or
+viewport changes. Preserve the walkthrough while collision geometry and scale
+await validation. The PSU library in public/psu remains available for future
+asset selection. This exercise needs no external models, textures or fonts.
+
+## ADR-007: Walkable Study 01 with development characters
+**Status:** Implemented on feature/phase-2b-walkable-tdsa, pending review, 2026-12-26.
+**Decision:** Preserve source GLB/Blender and the archive. Generate separate metre-based
+collision proxies and apply one documented furnishing translation; add provisional
+ceiling/ground/guards. Keep the original hall and mannequins as explicit fallbacks.
+Use supplied male/female models only for owner-authorized non-commercial development
+while owned avatars are prepared. Bind existing clips by name and use local Draco.
+Keep pure fire rules unchanged and share their in-memory session through the
+simulator layout. Use the supplied TDSA red/neutral square-surface style direction.
+**Consequences:** Architectural corrections and commercial rights require review;
+physical Android profiling remains open. No new dependency, backend, LMS, live
+equipment or deployment is introduced. See [implementation](11-WALKABLE-TDSA.md).
+
+## ADR-008 — Organise simulation activities around the BMS curriculum
+
+**Accepted direction, 27 December 2026.** BMS is the department. Fire & Security is the first specialisation and Fire Alarm Installer the pilot part-qualification. The [learning path](12-BMS-LEARNING-PATH.md) starts with TDSA introductory lessons. Courses reuse the building through lesson-specific activities. Record exploration, practice, assessed attempts and workplace evidence separately. The LMS remains proposed.

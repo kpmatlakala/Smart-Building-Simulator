@@ -1,5 +1,7 @@
 # V0.1 orientation walkthrough
 
+Historical delivery record. The original hall/mannequins remain fallbacks; see [Phase 2B](11-WALKABLE-TDSA.md) for the current primary building, development asset decision and verification.
+
 **Implemented on feature/simulator-walkthrough.** This is a fictional single-player
 orientation, before the equipment milestone. No grades or learner records are saved.
 
@@ -45,7 +47,7 @@ not openings. The lab doorway is 2.2 m wide; the capsule is 0.6 m in diameter.
 The station is solid. The spawn-to-station aisle is flat and unobstructed.
 The hall deliberately has no stairs or jump control.
 
-Camera clearance uses five rays around the near plane. This is an approximation,
+Camera clearance now uses nine orientation-aligned rays around the near plane. This is an approximation,
 not a full swept-sphere camera solver; review tight corners for the future model.
 A large frame delta is capped at 50 ms, with collision substeps at 120 Hz.
 Render snapshots update the interface about six times per second.

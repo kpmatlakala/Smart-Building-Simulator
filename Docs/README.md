@@ -2,10 +2,14 @@
 
 ## Current delivery
 
-The V0.1 orientation is implemented on the feature branch. See [walkthrough, verification and asset provenance](10-WALKTHROUGH.md). Broader LMS and equipment capabilities below remain planning material.
+Phase 2B adds the [walkable TDSA building and character system](11-WALKABLE-TDSA.md) to the orientation and Study 01 fire exercises. See [current state](02-CURRENT-STATE.md) and [review evidence](evidence/phase-2b/README.md). Broader LMS and equipment capabilities below remain planning material.
 
 
 Status: **planning / architecture baseline**, 2026-12-23. This is a living record, not a claim that LMS features exist.
+
+## Learning direction
+
+Start with the [BMS learning path and first simulator lesson](12-BMS-LEARNING-PATH.md). TDSA introduces BMS, then Fire & Security, followed by fire detection and the Fire Alarm Installer pilot.
 
 ## Read first
 1. [Project charter](01-PROJECT-CHARTER.md)

@@ -1,0 +1,17 @@
+{
+  "project": "desktop-chromium",
+  "browser": "161.0.8219.4",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "timing": {
+    "fps": 7.274586135023518,
+    "seconds": 5.086200000005963
+  },
+  "renderScale": "0.75",
+  "shadows": "false",
+  "renderer": "Chromium SwiftShader software rendering; not a physical device benchmark",
+  "drawCalls": "57",
+  "triangles": "30932"
+}

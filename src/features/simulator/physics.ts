@@ -20,8 +20,11 @@ export class CharacterController {
   step(x: number, z: number, running: boolean, elapsed: number) {
     const dt = Math.min(Math.max(elapsed, 0), 0.05);
     const count = Math.max(1, Math.ceil(dt / (1 / 120)));
-    const speed = running ? 4.5 : 2.4;
-    this.velocity.x = x * speed; this.velocity.z = z * speed;
+    const settings=this.config.movement;
+    const speed=settings ? running ? settings.runSpeed : settings.walkSpeed : running ? 4.5 : 2.4;
+    const rate=settings ? (Math.hypot(x,z)>0 ? settings.acceleration : settings.deceleration)*dt : Infinity;
+    const approach=(current:number,target:number)=>current+Math.max(-rate,Math.min(rate,target-current));
+    this.velocity.x=approach(this.velocity.x,x*speed);this.velocity.z=approach(this.velocity.z,z*speed);
     for (let i = 0; i < count; i++) {
       const sub = dt / count;
       this.velocity.y -= 28 * sub;
@@ -53,9 +56,12 @@ export function hasLineOfSight(world: Octree, origin: Vector3, target: Vector3) 
 
 export function cameraDistance(world: Octree, target: Vector3, direction: Vector3, desired: number) {
   let distance = desired;
-  // Five rays approximate the camera near-plane clearance, not only its centre.
-  for (const [x, y] of [[0, 0], [-0.16, 0], [0.16, 0], [0, -0.16], [0, 0.16]]) {
-    const origin = target.clone().add(new Vector3(x, y, 0));
+  // Nine rays approximate the camera near-plane clearance, not only its centre.
+  const right=new Vector3().crossVectors(new Vector3(0,1,0),direction).normalize();
+  if(right.lengthSq()===0)right.set(1,0,0);
+  const up=new Vector3().crossVectors(direction,right).normalize();
+  for (const [x, y] of [[0,0],[-.16,0],[.16,0],[0,-.16],[0,.16],[-.16,-.16],[-.16,.16],[.16,-.16],[.16,.16]]) {
+    const origin = target.clone().addScaledVector(right,x).addScaledVector(up,y);
     const hit = world.rayIntersect(new Ray(origin, direction));
     if (hit) distance = Math.min(distance, Math.max(0.25, hit.distance - 0.22));
   }

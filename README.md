@@ -1,78 +1,89 @@
 # TDSA Smart Building Simulator
 
-A Next.js / React / TypeScript / Three.js application for technical training.
-V0.1 implements a single-player orientation at **/simulator**.
+A Next.js / React / TypeScript / Three.js technical training prototype.
+**Phase 2B** adds the walkable TDSA Study 01 building to the orientation and
+fictional fire exercises. This feature branch is pending review, not deployed.
 
 ## Implemented
 
-- TDSA welcome, two original animated mannequins, and an original training hall.
-- Third-person walking/running, capsule collision, following/rotating camera.
-- Keyboard/mouse and touch joystick with simultaneous movement and look.
-- A fictional BMS practice station, completion/reset, and text inspection alternative.
-- Loading progress, failed-loading retry, unsupported-graphics guidance.
-- In-memory progress; no account or server connection required.
+- Real animated male/female character previews, walking/running/idle and selection.
+- Main entrance spawn, thirteen named spaces, capsule collision, furniture and
+  camera obstruction handling, keyboard/mouse and touch controls.
+- In-world MCP-01 Reception and SD-02 Server room interactions, sharing the
+  existing deterministic fire exercise with /simulator/fire and its device list.
+- Pause/reset/character change, loading/retry, original hall/mannequin fallbacks
+  and accessible text alternatives. Progress lasts only for the browser visit.
+- Shared red/neutral engineering UI tokens and square surfaces.
 
-The supplied Westgate/Ready Player Me assets remain archived while their
-individual reuse permissions are verified. The original hall/mannequins are the
-fallback specified in the development brief. No archived assets are copied into
-the active application. See [walkthrough and asset provenance](Docs/10-WALKTHROUGH.md).
+The supplied Ready Player Me characters are used only for owner-authorized
+non-commercial development review while original characters are prepared.
+See [implementation, assets and architectural corrections](Docs/11-WALKABLE-TDSA.md).
+The source building and archived Vite reference remain unchanged.
 
 ## Run locally
 
 Use Node.js **22.20 or later** (tests use TypeScript stripping).
 
-```bash
-npm ci
-npm run dev
-```
+    npm ci
+    npm run dev
 
-Open http://localhost:3000/simulator or use the homepage link. No environment
-variables are required. A WebGL 2-capable browser is needed for 3D; the text
-orientation works independently. A clean build downloads the existing Geist fonts.
+Open http://localhost:3000/simulator. No environment variables or backend are
+required. WebGL 2 is required for 3D; text orientation and the fire device-list
+alternative work independently. A clean build downloads the existing Geist fonts.
 
 ## Verify
 
-```bash
-npm run lint
-npm run typecheck
-npm test
-npm run build
-npx playwright install chromium
-npm run test:browser
-```
+    npm run lint
+    npm run typecheck
+    npm test
+    npm run build
+    npx playwright install chromium
+    npm run test:browser
 
-Run the build first. Browser tests start the production Next.js app on loopback port 3105. They use Chromium
-desktop and Pixel 7 touch emulation, not a physical Android device. Local reports
-are ignored. Screenshots for review are under [Docs/evidence](Docs/evidence/).
+Build first. Browser checks own a production server on loopback port **3106**
+(the port must be free) and use Chromium desktop and Pixel 7 touch emulation.
+They do not establish physical Android performance. The full keyboard tour
+takes several minutes on software rendering. Reports are ignored; review
+screenshots and recorded results are in [Phase 2B evidence](Docs/evidence/phase-2b/README.md).
+
+Regenerate reviewed runtime collision data after changing the source:
+
+    node scripts/build-tdsa-runtime.mjs
+
+Then inspect the diff and rerun all checks. Do not assume source room anchors
+are safe standing points or collision boundaries.
 
 ## Controls
 
 | Desktop | Touch / interface |
 | --- | --- |
-| WASD / arrows: move | Left virtual stick: move |
+| WASD / arrows: move | Left virtual joystick: move |
 | Shift: run | Run toggle |
-| Drag mouse: rotate camera | Drag the right scene area to look |
-| E: inspect nearby visible station | Inspect button |
-| Tab: leave canvas for interface | Large reset/view/pause controls |
+| Mouse drag: rotate camera | Drag scene separately to look |
+| E: inspect nearby visible object | Inspect button |
+| Tab: leave canvas | Device list offers navigation-free exercises |
+| Pause menu | Resume, reset camera/position, change character, exit |
 
-Return to spawn also resets the orientation. Change avatar creates a fresh scene.
-Text inspection provides the same orientation outcome without requiring navigation.
+Reset position also resets orientation; it preserves the fire exercise.
+Restart exercise resets fire progress. Reload ends the in-memory session.
 
 ## Repository layout
 
-- `src/app/`: App Router homepage and simulator route.
-- `src/features/simulator/`: interface, renderer, controls, avatar, physics, task rules.
-- `public/simulator/hall.json`: metre-based environment, collision solids, spawn and station anchor.
-- `tests/`: task/configuration/collision tests and browser walkthrough tests.
-- `Docs/`: current state, future architecture, verification and handoff.
-- `_/PSU VR - Demo/`: preserved reference; not the active app.
-- `public/TDSA - Floor Plan v0.3 and 3D Study 01/`: supplied design inputs.
-- `Docs/handoffs/study-01/`: next building candidate.
+- src/app/: Next.js routes and shared simulator session layout.
+- src/features/simulator/: UI, input, physics and orientation rules.
+- src/features/characters/: registry, local asset loading, animation and preview.
+- src/features/environment/: room registry and Study 01 runtime adapter.
+- src/features/interactions/: proximity/visibility interaction registry.
+- src/features/fire/: existing deterministic alarm/fault rules and exercise UIs.
+- public/simulator/: original hall and generated TDSA runtime configuration.
+- public/TDSA_FloorPlan_v0.3/: preserved architectural source inputs.
+- public/psu/: supplied reference assets; only selected character/decoder assets load.
+- _/PSU VR - Demo/: preserved reference, not the active app.
+- Docs/: current state, verification, decisions and future proposals.
 
 ## Release boundaries
 
-This orientation precedes the roadmap's equipment milestone. TDSA building
-integration, real equipment simulation, fire logic, fault scenarios, LMS,
-authentication, persistence, multiplayer and VR remain **Proposed**.
-Physical Android performance and asset clearance remain **Unverified**.
-No deployment is included.
+LMS, authentication, persistence, formal assessment/certification, multiplayer,
+VR and live BMS connections remain **Proposed**. Commercial character clearance,
+architectural approval and physical-device validation remain outstanding.
+There is no accreditation, installation-compliance or production-readiness claim.

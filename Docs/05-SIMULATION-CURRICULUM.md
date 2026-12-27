@@ -1,5 +1,9 @@
 # Simulation curriculum mapping — proposed
 
+## Teaching order
+
+Follow the [BMS learning path](12-BMS-LEARNING-PATH.md) for the introductory programmes, pilot module map and lesson 00.01. The scenarios below form a reusable activity bank across roles. They are not all Installer requirements.
+
 ## Initial technical scope
 Use a fire detection system as the first vertical slice: building floor plan → devices/zones → alarm panel → event log → guided fault-finding → practical rubric.
 
