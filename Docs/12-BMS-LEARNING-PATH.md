@@ -107,6 +107,10 @@ Each simulation activity should specify the lesson and scenario versions, mode, 
 
 ## First lesson to build · 00.01
 
+**Implementation status: Implemented in this worktree, pending review.** The initial session-only route
+and text/3D handoff are available at `/courses/bms/lessons/00-01`. This is not
+learner account enrolment, persisted progress or assessed qualification evidence.
+
 **Objective.** Explain how a BMS gives an operator visibility across a building. Identify where a signal originated and distinguish the source device, local panel and building overview.
 
 1. Open the BMS course and read a short site briefing. Offer the 3D walkthrough and an equivalent keyboard-accessible event list.

@@ -24,6 +24,10 @@ Start with the [BMS learning path and first simulator lesson](12-BMS-LEARNING-PA
 
 ## Building design handoffs
 
+[LMS + BMS visual remix](13-LMS-BMS-DESIGN-STUDY.md) records the proposed
+learning/studio/authoring direction and the isolated `/design-lab` preview.
+This is a design study, not an implemented LMS.
+
 [Study 01 simulator handoff](handoffs/study-01/README.md) includes the static GLB, 13 space reference points, a blank equipment review template and browser test steps.
 
 ## Working agreement

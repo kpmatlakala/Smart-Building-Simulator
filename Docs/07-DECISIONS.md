@@ -22,6 +22,18 @@
 ## Pending ADRs
 Auth, database, storage, hosting, analytics, R3F adoption, external LMS protocol, and course accreditation mappings.
 
+## ADR-009 — Isolated LMS + BMS visual study
+
+**Status:** Proposed visual direction for review, 29 December 2026.
+**Decision:** Remix the user-supplied interface references in an isolated
+`/design-lab` route. Use the existing TDSA identity, supplied building assets and
+optional orbit renderer. Connect learning, building inspection and a proposed
+lesson editor through a shared shell; label sample data and temporary state.
+**Consequences:** Existing application routes and deterministic fire rules stay
+independent. This introduces no production LMS, accounts, persistence, publishing,
+assessment or multiplayer. Review the concept before applying the shell to real
+lessons. See [design study](13-LMS-BMS-DESIGN-STUDY.md).
+
 ## ADR-005 — Playable orientation before equipment and LMS
 **Status:** Implemented on feature/simulator-walkthrough, 2026-12-26.
 **Decision:** Deliver a browser-only orientation first. Use original primitive hall/mannequins while component-level asset clearance is unverified; keep the archive intact. Use existing Three.js with capsule/octree collisions and pure in-memory task rules. No R3F, backend or global store is needed. Node tests cover task/physics; Playwright covers desktop/touch walkthroughs.

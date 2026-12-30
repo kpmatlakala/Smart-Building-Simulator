@@ -39,7 +39,7 @@ function Study({ selected, select, state, retry }: Selection & { retry: () => vo
   </section>;
 }
 
-export default function FireLab() {
+export default function FireLab({ returnTo, returnLabel = "← TDSA / Orientation" }: { returnTo?: string; returnLabel?: string } = {}) {
   const {selected,select,state,update}=useFireSession();
   const [attempt, retry] = useState(0);
   const [showModel, toggle] = useState(true);
@@ -48,7 +48,7 @@ export default function FireLab() {
   const count = devices.filter(d => state.stages[d.id] === "Restored").length;
   const last = state.events.at(-1);
   return <main className={s.lab}>
-    <header><Link href="/simulator">← TDSA / Orientation</Link>
+    <header><Link href={returnTo ?? "/simulator"}>{returnLabel}</Link>
       <button onClick={() => toggle(!showModel)}>{showModel ? "Use text only" : "Show 3D model"}</button>
     </header>
     <div className={s.title}>

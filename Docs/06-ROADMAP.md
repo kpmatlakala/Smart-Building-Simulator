@@ -11,7 +11,7 @@ commercial asset rights and design approval gates remain open.
 ## Next work on the walkable building
 
 - **Phase 2B.1 · Indoor navigation.** Compare camera and inspection views before changing room dimensions. Record desktop and touch results.
-- **Phase 2C · First LMS lesson.** Build [00.01, What is a BMS?](12-BMS-LEARNING-PATH.md) with a briefing, read-only overview, alarm and fault comparison, accessible alternative, feedback and return to the course. Verify the same completion rule on both paths.
+- **Phase 2C · First LMS lesson.** Session-only [00.01, What is a BMS?](12-BMS-LEARNING-PATH.md) implementation is available for review with a briefing, read-only overview, alarm and fault comparison, accessible alternative, feedback and return to the course. LMS accounts and persisted progress remain proposed.
 - **Phase 2D · Equipment.** Add reviewed devices and interactions for Fire & Security lessons. Use the Installer module map to prioritise content before Phase 3 persistence and assessment.
 
 ## Orientation precursor — V0.1
