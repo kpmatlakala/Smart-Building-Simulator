@@ -1,0 +1,1605 @@
+{
+  "qualification": "121928",
+  "scope": "This is a formative course resource. It does not confer competence, replace the controlled curriculum, authorise live work or substitute for supervised practice, workplace records and external assessment.",
+  "safety": "Use only inert samples, approved disconnected training boards, fictional records or simulation in class. Never operate a live panel, disable protection, release an agent, energise a circuit, climb or enter a restricted area for these exercises. In a real incident stop training and follow the site emergency plan.",
+  "workplace": "A competent person must approve the workplace, supervision, task limits and controls before work begins. Follow current South African requirements, the applicable licensed standards, site rules and model-specific instructions. Escalate conflicts and missing permissions before proceeding.",
+  "mapping": "Use the SAQA register for award-level planning. The detailed curriculum §3C calls communication WM-02 and installation WM-03. SAQA, the curriculum summary and Technician EAS §6.1 reverse these. Match by subject, preserve both identifiers and obtain written clarification before uploading formal results.",
+  "modules": [
+    {
+      "module": "KM-01",
+      "curriculumModule": "KM-01",
+      "title": "Health and safety on a fire alarm job",
+      "section": "Knowledge",
+      "credits": 1,
+      "goal": "Decide whether a proposed job can start and explain what must change before work continues.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 6,
+      "lessons": [
+        {
+          "key": "KM-01-KT01",
+          "title": "Whose rule applies?",
+          "teachingText": "Start with the task and location. The Occupational Health and Safety Act provides a South African framework. Your employer translates applicable duties into procedures. The host controls access, permits and emergency arrangements. A work order describes scope. A permit records permission for defined conditions. One cannot stand in for the other.",
+          "promptType": "Try it",
+          "prompt": "List the employer procedure and host permission you would seek before accessing a locked room.",
+          "page": 6
+        },
+        {
+          "key": "KM-01-KT02",
+          "title": "Choose protection for the exposure",
+          "teachingText": "Personal protective equipment (PPE) has limits. Select it for the residual hazard after other controls. A face shield alone cannot prevent a fall. Check fit, condition and compatibility. A strap that breaks the seal of another item can undermine protection.",
+          "promptType": "Try it",
+          "prompt": "On a sample PPE card, identify a defect, its consequence and who can replace the item.",
+          "page": 6
+        },
+        {
+          "key": "KM-01-KT03",
+          "title": "Make a briefing observable",
+          "teachingText": "Attendance proves presence. To check understanding, ask a colleague to identify the boundary, name a stop condition and repeat the reporting route. Include visitors and anyone affected by the work. Rebrief when the task, people or location change.",
+          "promptType": "Try it",
+          "prompt": "Write one question that reveals whether the new assistant knows when to stop.",
+          "page": 6
+        },
+        {
+          "key": "KM-01-KT04",
+          "title": "Read signs as instructions",
+          "teachingText": "A warning identifies danger, a prohibition rules out an action, a mandatory sign directs behaviour and a safe-condition sign helps locate facilities or routes. Read symbol and text together. A sign hidden behind a temporary screen cannot guide a new arrival.",
+          "promptType": "Try it",
+          "prompt": "Sketch where a visitor first needs to see the restriction at Reception.",
+          "page": 6
+        },
+        {
+          "key": "KM-01-KT05",
+          "title": "Avoid exposure to a fall",
+          "teachingText": "First ask whether the information can be obtained at floor level. Where elevated access remains necessary, a competent planner must select suitable access and collective protection, assess the surface, people below and rescue arrangements. A sticker alone says little about today's condition.",
+          "promptType": "Try it",
+          "prompt": "Use a maintenance photograph to identify two questions that might remove the need to climb.",
+          "page": 7
+        },
+        {
+          "key": "KM-01-KT06",
+          "title": "Recognise a confined-space problem",
+          "teachingText": "A restricted opening, possible harmful atmosphere or risk of engulfment changes the planning problem. An open hatch or a colleague nearby does not establish safe entry. Refer classification, atmospheric assessment, authorisation and rescue planning to the competent team.",
+          "promptType": "Try it",
+          "prompt": "A cable route enters a tank. Record your decision at the boundary and the information missing.",
+          "page": 7
+        },
+        {
+          "key": "KM-01-KT07",
+          "title": "Separate shock and arc hazards",
+          "teachingText": "Shock involves current passing through the body. An electrical arc can release destructive heat and pressure without direct bodily contact. Stored energy and secondary supplies can remain after a display goes dark. An authorised person must manage isolation and verification.",
+          "promptType": "Try it",
+          "prompt": "Identify the unjustified inference in “the screen is blank, so the enclosure is safe”.",
+          "page": 7
+        },
+        {
+          "key": "KM-01-KT08",
+          "title": "Understand area classification",
+          "teachingText": "Flammable gases, vapours or dust can make ordinary equipment unsuitable. Area classification records and equipment certification guide specialist selection. A clean-looking room offers no proof of classification. Keep ordinary training equipment outside any suspect area.",
+          "promptType": "Try it",
+          "prompt": "Draft a request for the current classification drawing and responsible specialist.",
+          "page": 7
+        },
+        {
+          "key": "KM-01-KT09",
+          "title": "Assess risk before selecting controls",
+          "teachingText": "A hazard is a source of harm. Risk considers exposure, likelihood and consequence. Identify who can be harmed. Seek elimination first, then substitution, engineering controls, work rules and PPE. Name a person to check residual risk and define when to revisit it.",
+          "promptType": "Try it",
+          "prompt": "Rewrite “take care” as a control with an owner and an observable check.",
+          "page": 8
+        },
+        {
+          "key": "KM-01-KT10",
+          "title": "Store equipment for the next shift",
+          "teachingText": "Separate serviceable stock, suspect returns and waste. Protect fragile heads against dust and impact. Use the specified storage conditions. Keep identifiers visible, prevent uncontrolled movement and maintain clear access. A damaged asset needs a traceable disposition.",
+          "promptType": "Try it",
+          "prompt": "Create labels for one unopened detector and one returned unit with an illegible serial.",
+          "page": 8
+        },
+        {
+          "key": "KM-01-KT11",
+          "title": "Manage impairment",
+          "teachingText": "An impairment is a loss or reduction of protection. Map the affected area and functions. The responsible person coordinates permission, notifications, interim precautions, time limits and verified restoration. An unplanned loss deserves immediate escalation under the site plan.",
+          "promptType": "Try it",
+          "prompt": "Explain why a completed repair ticket alone cannot close an impairment.",
+          "page": 8
+        }
+      ],
+      "activity": {
+        "title": "The occupied entrance",
+        "scenario": "A team plans a ceiling inspection over Reception. The area was empty at 07:00. At 08:00 a queue extends below the work. The ladder ID cannot be read and there is no confirmation of the effect on detection.",
+        "workedExample": "For a tool trolley left across an exit, the hazard is obstruction. Visitors and staff are exposed. Remove it to the allotted store, ask the area owner to check the full route and record the result. Recheck when deliveries arrive. The action changes the hazard itself.",
+        "questions": [
+          "Name two reasons to hold this job.",
+          "Propose a safer way to obtain the information first.",
+          "Who can close the impairment question and on what evidence?"
+        ],
+        "submission": "Risk register with hazard, exposure, control, owner and review time."
+      }
+    },
+    {
+      "module": "KM-02",
+      "curriculumModule": "KM-02",
+      "title": "Electrical principles for detection systems",
+      "section": "Knowledge",
+      "credits": 8,
+      "goal": "Interpret a circuit record, calculate expected values and explain what a measurement can establish.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 10,
+      "lessons": [
+        {
+          "key": "KM-02-KT01",
+          "title": "Units are part of the result",
+          "teachingText": "An ampere measures current, a volt potential difference, an ohm resistance and a watt power. Milli means one thousandth and kilo means one thousand. Convert before combining values. A written 18 with no unit is not a measurement another person can repeat.",
+          "promptType": "Try it",
+          "prompt": "Convert 18 mA to A and 2.2 kΩ to Ω. Retain units in the calculation.",
+          "page": 10
+        },
+        {
+          "key": "KM-02-KT02",
+          "title": "Choose a measurement question",
+          "teachingText": "A voltmeter compares potential between points. An ammeter measures current through a path. An ohmmeter uses its own test source. A resistance result from a connected network can include parallel paths. Read the instrument function, range, units and calibration status before interpreting a trace.",
+          "promptType": "Try it",
+          "prompt": "A saved image shows 0.024 with no mode. What evidence would let you call it 24 mA?",
+          "page": 10
+        },
+        {
+          "key": "KM-02-KT03",
+          "title": "Voltage depends on the reference",
+          "teachingText": "A supply maintains a potential difference. A reading relates to a specified pair of points, load and time. A difference between source and load readings taken under the same conditions can reveal loss along the path. A reference change can invalidate the comparison.",
+          "promptType": "Try it",
+          "prompt": "A model gives 24.0 V at source and 22.8 V at load under one load condition. Calculate the difference.",
+          "page": 10
+        },
+        {
+          "key": "KM-02-KT04",
+          "title": "Follow current through branches",
+          "teachingText": "At a junction the total current entering equals the total leaving in the steady model. Branch currents add. In a simple series path all elements share current. Adding the same series current twice overstates supply demand.",
+          "promptType": "Try it",
+          "prompt": "Combine parallel loads of 12, 18 and 30 mA. Express the total in A.",
+          "page": 10
+        },
+        {
+          "key": "KM-02-KT05",
+          "title": "Predict resistance and power",
+          "teachingText": "For an ideal resistor V = I × R and P = V × I. Series resistances add. For two parallel resistors the equivalent is their product divided by their sum. Two 1 kΩ resistors in parallel give 500 Ω. Real detector electronics can change their current with state.",
+          "promptType": "Try it",
+          "prompt": "Find current and power for an ideal 2 kΩ load across 10 V. Explain why it is a model.",
+          "page": 11
+        },
+        {
+          "key": "KM-02-KT06",
+          "title": "Relays separate a command from a result",
+          "teachingText": "A coil creates a magnetic field that can move contacts. A normally open contact is open in its specified rest state. The coil rating and contact duty are separate. A command at the panel does not prove contact movement or fan response. Look for independent feedback.",
+          "promptType": "Try it",
+          "prompt": "Draw three boxes for demand, contact change and plant feedback. Mark which box a command log proves.",
+          "page": 11
+        },
+        {
+          "key": "KM-02-KT07",
+          "title": "Transformers and ratings",
+          "teachingText": "A conventional transformer uses changing magnetic flux to couple windings. An ideal secondary-to-primary voltage ratio follows the turns ratio. A transformer alone does not deliver regulated DC. Rectification and regulation have other roles. Ratings and isolation must be checked from documentation.",
+          "promptType": "Try it",
+          "prompt": "A virtual 4:1 primary-to-secondary turns ratio receives 12 V AC. Predict the ideal secondary voltage.",
+          "page": 11
+        },
+        {
+          "key": "KM-02-KT08",
+          "title": "Capacitors store charge",
+          "teachingText": "Capacitance relates charge to voltage. A capacitor stores energy in an electric field and can smooth changing voltage. Stored charge may persist when a supply is removed. Visual inspection cannot confirm discharge. Use a circuit simulation to compare two discharge curves.",
+          "promptType": "Try it",
+          "prompt": "If only capacitance doubles at fixed resistance, what happens to the ideal time constant R × C?",
+          "page": 11
+        },
+        {
+          "key": "KM-02-KT09",
+          "title": "Diodes steer current",
+          "teachingText": "A diode conducts much more readily in one direction. A rectifier uses this asymmetry to produce a one-directional waveform. Some assemblies include protection against reversed polarity or inductive transients. Identify the actual symbol and data sheet before inferring purpose.",
+          "promptType": "Try it",
+          "prompt": "Explain why a diode alone cannot promise a steady regulated output.",
+          "page": 12
+        }
+      ],
+      "activity": {
+        "title": "Account for a missing volt",
+        "scenario": "In a virtual circuit two 600 Ω resistors are in parallel across an ideal 12 V source. Another learner claims 10 mA total. A separate screenshot shows 11 V at the remote point without a time or load state.",
+        "workedExample": "For two 400 Ω parallel branches at 8 V each draws 8/400 = 0.020 A. The source supplies 40 mA. The equivalent resistance is 200 Ω. Check by calculating 8/200 = 0.040 A. Total power is 8 × 0.040 = 0.32 W.",
+        "questions": [
+          "Calculate the branch and total currents for the 12 V case.",
+          "Calculate equivalent resistance and total power.",
+          "Can the other screenshot prove a 1 V cable loss?"
+        ],
+        "submission": "Labelled circuit sketch and calculations with units and a cross-check."
+      }
+    },
+    {
+      "module": "KM-03",
+      "curriculumModule": "KM-03",
+      "title": "Communication and job control",
+      "section": "Knowledge",
+      "credits": 1,
+      "goal": "Produce a record that another team can act on without guessing what happened.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 14,
+      "lessons": [
+        {
+          "key": "KM-03-KT01",
+          "title": "From observation to handover",
+          "teachingText": "Separate facts, interpretations and requests. State date, time, location, asset, observed state, information source, action, owner and next review. An opinion such as “bad detector” is a hypothesis until supported. Use approved channels, repeat critical details back and ask the receiver to confirm responsibility.",
+          "promptType": "Try it",
+          "prompt": "Rewrite “the thing in the back is broken” using the device register and a named next action.",
+          "page": 14
+        },
+        {
+          "key": "KM-03-KT01",
+          "title": "Control the job card",
+          "teachingText": "Before departure reconcile the current drawing, materials, clean vehicle, tools and instruments against the work schedule. Record custody of borrowed items. Separate completed quantities from outstanding work. A photograph without a time or asset reference is hard to audit. Keep client images off personal messaging channels.",
+          "promptType": "Try it",
+          "prompt": "Create a three-row issue register showing document, revision and recipient.",
+          "page": 14
+        },
+        {
+          "key": "KM-03-KT01",
+          "title": "Respond to pressure professionally",
+          "teachingText": "If asked to certify an unobserved result, state the known facts, explain the missing evidence and give the next review point. Use the site emergency channel for an actual alarm. Never delay the emergency response while composing a routine email. Log the communication after immediate duties.",
+          "promptType": "Try it",
+          "prompt": "Write the sentence you would use to decline an unsupported sign-off while keeping the client informed.",
+          "page": 14
+        }
+      ],
+      "activity": {
+        "title": "A report changes as it travels",
+        "scenario": "The 09:14 transcript reads SD-02, Server room, Z02, fault. At 09:16 a colleague writes “fire in Reception, fixed”. The only further entry is acknowledgement at 09:15.",
+        "workedExample": "A useful update reads “10:20. The Z01 drawing and point list disagree about MCP-01. Drawing query Q4 is open. Design lead to reply by 13:00. Reception supervisor has acknowledged the query.” It identifies the evidence, gap and owner without guessing a cause.",
+        "questions": [
+          "Which three claims are unsupported?",
+          "Draft a correction without erasing history.",
+          "How would you confirm that the correction reached the right person?"
+        ],
+        "submission": "Corrected event entry and a concise next-shift message."
+      }
+    },
+    {
+      "module": "KM-04",
+      "curriculumModule": "KM-04",
+      "title": "How a fire alarm installation works",
+      "section": "Knowledge",
+      "credits": 10,
+      "goal": "Trace an event through an installation and identify the checks that link the drawing to the finished work.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 16,
+      "lessons": [
+        {
+          "key": "KM-04-KT01",
+          "title": "Recognise fire signatures",
+          "teachingText": "Combustion requires fuel, an oxidising agent and sufficient energy for the reaction to continue. A smouldering source can produce smoke before appreciable heat reaches a ceiling. A rapid flaming event can show a different signature. Detector selection depends on the credible hazard and environment.",
+          "promptType": "Try it",
+          "prompt": "Contrast smoke and heat as indicators in a dusty workshop. List missing design information.",
+          "page": 16
+        },
+        {
+          "key": "KM-04-KT02",
+          "title": "Separate interference from cause",
+          "teachingText": "Changing fields near equipment or shared paths can couple disturbances into other circuits. Repeated events near motor starts justify a timing comparison and route review. Coincidence alone cannot establish the mechanism. Follow the specified segregation and screening arrangements.",
+          "promptType": "Try it",
+          "prompt": "Prepare a two-column timeline for fan starts and recorded disturbances.",
+          "page": 16
+        },
+        {
+          "key": "KM-04-KT03",
+          "title": "Select and account for tools",
+          "teachingText": "A tool must suit its material, accessory and intended use. A worn cutting edge may damage insulation. A missing guard changes the risk. Check the inspection record, visual condition and authorised operator before issue. Withdraw questionable items from use.",
+          "promptType": "Try it",
+          "prompt": "Choose between an intact labelled sample and one with a damaged handle. Document the rejection.",
+          "page": 16
+        },
+        {
+          "key": "KM-04-KT04",
+          "title": "Treat the cable route as a system",
+          "teachingText": "Performance depends on cable, supports, fixings, substrate, environmental conditions and penetrations. A cable rating alone cannot prove the support arrangement. Record changes before routes disappear above a ceiling. Refer barrier penetrations for approved fire-stopping details.",
+          "promptType": "Try it",
+          "prompt": "List the evidence missing if a photo shows only the outer sheath.",
+          "page": 16
+        },
+        {
+          "key": "KM-04-KT05",
+          "title": "Understand cable test evidence",
+          "teachingText": "Continuity concerns whether a conductive path exists. Insulation tests address unwanted paths. A continuity result cannot establish insulation performance. Some test methods can damage connected electronics. Require an authorised method, circuit identity, equipment status, result and acceptance basis.",
+          "promptType": "Try it",
+          "prompt": "Classify a bare “OK” beside circuit C4. Which fields must be recovered?",
+          "page": 17
+        },
+        {
+          "key": "KM-04-KT06",
+          "title": "Position and mount consistently",
+          "teachingText": "A drawing locates a device in relation to its environment. A new bulkhead, grille or partition can change that environment. Check orientation, substrate, access and labels against approved details. Record a discrepancy before relocating anything.",
+          "promptType": "Try it",
+          "prompt": "Mark a new ceiling obstruction on a copy of the plan and request review.",
+          "page": 17
+        },
+        {
+          "key": "KM-04-KT07",
+          "title": "Connect identity to terminals",
+          "teachingText": "A terminal designation belongs to a particular device and version. Similar housings can have different interfaces. Check the drawing, conductor IDs and manufacturer information together. Unsupported strands or unclear labels on a sample merit correction before inspection closes.",
+          "promptType": "Try it",
+          "prompt": "Trace one conductor label between a mock schedule and terminal drawing.",
+          "page": 17
+        },
+        {
+          "key": "KM-04-KT08",
+          "title": "Understand configuration",
+          "teachingText": "A point address identifies a device within a defined system context. The location text helps people find it. A zone groups locations for the response plan. These fields can disagree independently. A configuration revision should tie back to the approved schedule.",
+          "promptType": "Try it",
+          "prompt": "Two devices have the same text but different addresses. Describe a possible response delay.",
+          "page": 17
+        },
+        {
+          "key": "KM-04-KT09",
+          "title": "Sequence the installation",
+          "teachingText": "Start with agreed scope, risk controls, revision and materials. Coordinate access, other trades and inspection points. Schedule inspection before concealment, then record deviations, results and outstanding tasks. Installation completion and commissioning acceptance answer different questions.",
+          "promptType": "Try it",
+          "prompt": "Choose a hold point before a ceiling is closed and explain what it protects.",
+          "page": 18
+        },
+        {
+          "key": "KM-04-KT10",
+          "title": "Recognise an assistance request",
+          "teachingText": "An emergency assistance system may let a person request help at an accessible location. The intended recipient, acknowledgement and attendance process depend on the approved brief. Treat its event class separately from fire detection even if the same desk displays both.",
+          "promptType": "Try it",
+          "prompt": "Create distinct display messages for a help request and a manual fire signal.",
+          "page": 18
+        },
+        {
+          "key": "KM-04-KT11",
+          "title": "Voice instructions need understanding",
+          "teachingText": "A signal may be audible while speech remains difficult to understand. Background noise, reverberation, language and occupancy matter. The evacuation strategy governs message content and areas. Record audibility and intelligibility as different design questions.",
+          "promptType": "Try it",
+          "prompt": "Explain how an echoing hall can produce a loud but unclear message.",
+          "page": 18
+        },
+        {
+          "key": "KM-04-KT12",
+          "title": "Lighting supports movement",
+          "teachingText": "Emergency lighting supports visibility when normal lighting fails. Signs communicate routes and destinations. An illuminated sounder is not evidence of suitable escape-route lighting. Review the separate design, supply arrangements and test records.",
+          "promptType": "Try it",
+          "prompt": "Name two distinct documents needed to review an alarm and lighting interface.",
+          "page": 18
+        },
+        {
+          "key": "KM-04-KT13",
+          "title": "Differentiate initiating and output devices",
+          "teachingText": "A manual call point records human initiation. Automatic detectors respond to specified phenomena. Control and indicating equipment processes signals. Notification appliances warn people. Interface modules exchange information with other systems. Each link requires its own recorded observation.",
+          "promptType": "Try it",
+          "prompt": "Classify a call point, optical sensor, sounder and BMS event display by role.",
+          "page": 19
+        },
+        {
+          "key": "KM-04-KT14",
+          "title": "Radio changes the evidence needed",
+          "teachingText": "Wireless communication introduces path quality, interference, supervision and power-source issues. A single received message gives limited evidence. Building changes such as metal shelving can change conditions. Retain the approved survey and manufacturer verification results.",
+          "promptType": "Try it",
+          "prompt": "Explain why an earlier survey may need review after a warehouse refit.",
+          "page": 19
+        }
+      ],
+      "activity": {
+        "title": "The wrong device on the plan",
+        "scenario": "Drawing D3 shows a smoke detector in Reception. The approved training schedule R2 lists MCP-01, a manual call point. A new duct crosses the drawn route. A contractor wants the ceiling closed today.",
+        "workedExample": "For SD-02 the point ID identifies a detector, Z02 identifies the response area and “Server room” tells an operator where to look. A new partition can make the location text misleading even when the electronics respond normally. Raise a drawing query and keep both revisions.",
+        "questions": [
+          "Why does the device mismatch matter?",
+          "What evidence should be captured before concealment?",
+          "Would a successful BMS display settle either issue?"
+        ],
+        "submission": "Drawing query, route review and an inspection hold record."
+      }
+    },
+    {
+      "module": "KM-05",
+      "curriculumModule": "KM-05",
+      "title": "Design from a brief",
+      "section": "Knowledge",
+      "credits": 10,
+      "goal": "Translate an occupancy brief into reviewable design decisions and identify evidence still required.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 21,
+      "lessons": [
+        {
+          "key": "KM-05-KT01",
+          "title": "Define the protection objective",
+          "teachingText": "Start with who is at risk, how people use each space, the emergency strategy and whether life, property or both are objectives. A category describes intended coverage. A technology choice describes how it might be delivered. Agree scope, exclusions and authority with stakeholders before counting devices.",
+          "promptType": "Try it",
+          "prompt": "Write one interview question each for an operator, facilities manager and occupant representative.",
+          "page": 21
+        },
+        {
+          "key": "KM-05-KT01",
+          "title": "Choose a design basis",
+          "teachingText": "A prescriptive approach applies documented provisions to their stated conditions. A performance approach defines objectives, scenarios, measures and validation. A rational design requires professional justification and appropriate review. Name the designer, approval route and standards editions used. Record deviations and their disposition.",
+          "promptType": "Try it",
+          "prompt": "Explain why a vendor layout alone cannot establish a project’s legal design basis.",
+          "page": 21
+        },
+        {
+          "key": "KM-05-KT01",
+          "title": "Locate an event",
+          "teachingText": "A conventional detection circuit generally identifies an affected area. An addressable point can add individual identity. A loop describes connectivity and a zone describes a response area. A loop can cross zones. The same address may occur on different loops, so preserve panel and loop context.",
+          "promptType": "Try it",
+          "prompt": "Make a unique register key for point 07 on each of two loops served by one panel.",
+          "page": 21
+        },
+        {
+          "key": "KM-05-KT01",
+          "title": "Check geometry and performance",
+          "teachingText": "Use verified dimensions, ceiling profiles, obstructions, ventilation and environmental conditions. Plot actual walking paths around barriers. Compare each design choice to its applicable requirement. Sound readings need receiver position, background and test conditions. Decibels cannot be added as ordinary numbers.",
+          "promptType": "Try it",
+          "prompt": "A line across a wall is 6 m. The walkable route has legs of 4, 5 and 3 m. Which distance describes travel?",
+          "page": 21
+        },
+        {
+          "key": "KM-05-KT01",
+          "title": "Specify interfaces and responsibilities",
+          "teachingText": "A cause-and-effect matrix links an input and conditions to expected outputs, indications and feedback. Define which system owns each action. Coordinate voice, signage, lighting, monitoring and suppression specialists. The designer specifies intent, the installer records construction, the commissioner verifies behaviour and the maintainer preserves service history.",
+          "promptType": "Try it",
+          "prompt": "Write one matrix row for the training call point. Include a field for independent observation.",
+          "page": 22
+        },
+        {
+          "key": "KM-05-KT01",
+          "title": "Review special detection methods",
+          "teachingText": "An aspirating system transports air through a designed sampling network. Voids and airflow affect the design. A projected beam relies on a suitable optical path. Movement and obstructions matter. Use approved software with checked inputs and retain the calculation version. A drawing alone cannot prove performance.",
+          "promptType": "Try it",
+          "prompt": "List the separate spaces to investigate in a server room with a raised floor and suspended ceiling.",
+          "page": 22
+        }
+      ],
+      "activity": {
+        "title": "A brief with missing geometry",
+        "scenario": "A client requests a design from a screenshot. A hotel has sleeping guests, a hospital has assisted movement and a data room has a floor void. The screenshot has no scale or ceiling heights.",
+        "workedExample": "A proposed walking path has segments of 3 m, 4 m and 5 m. The route length is 12 m. A direct 8 m line through the wall understates the actual path by 4 m. Both numbers are examples. Acceptance requires the relevant measured path and verified criterion.",
+        "questions": [
+          "Name four missing inputs before making a coverage claim.",
+          "Give a different design question for each occupancy.",
+          "Explain why two loops do not automatically mean two zones."
+        ],
+        "submission": "Three occupancy questions, a sketch legend and an assumptions register."
+      }
+    },
+    {
+      "module": "KM-06",
+      "curriculumModule": "KM-06",
+      "title": "Maintenance and fault investigation",
+      "section": "Knowledge",
+      "credits": 10,
+      "goal": "Evaluate a reported symptom, test an explanation against evidence and record the unresolved risk.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 24,
+      "lessons": [
+        {
+          "key": "KM-06-KT01",
+          "title": "Read the history first",
+          "teachingText": "Repeated reports for several devices on one route suggest examining common dependencies. A single reported point may still reflect an upstream problem. Compare previous works, route changes, environmental conditions and time patterns before narrowing the fault domain.",
+          "promptType": "Try it",
+          "prompt": "Which shared feature would you investigate if three devices on one branch change at once?",
+          "page": 24
+        },
+        {
+          "key": "KM-06-KT02",
+          "title": "Capacity and voltage differ",
+          "teachingText": "A battery can show a plausible terminal voltage yet fail to support the required load. Review identity, age, environment, service history and approved capacity evidence. Ampere-hours describe charge under specified conditions. They are different from amperes of current.",
+          "promptType": "Try it",
+          "prompt": "Explain why a voltage photograph alone cannot settle a capacity question.",
+          "page": 24
+        },
+        {
+          "key": "KM-06-KT03",
+          "title": "Separate supply and load",
+          "teachingText": "Compare readings taken under the same known conditions at relevant points. A source that changes with load raises a different question from a stable source with a change only at a remote point. Confirm instrument status and timestamps before interpreting the difference.",
+          "promptType": "Try it",
+          "prompt": "Explain why a standby reading at one end and an alarm reading at the other are an unfair comparison.",
+          "page": 24
+        },
+        {
+          "key": "KM-06-KT04",
+          "title": "Cleaning is device-specific",
+          "teachingText": "Dust can scatter light inside an optical chamber. Some devices compensate within limits. A contamination indication is evidence to review against the manual. Unapproved sprays can leave residue or damage a sensor. Record method, condition and the required functional check.",
+          "promptType": "Try it",
+          "prompt": "A head looks clean after service. What functional evidence is still missing?",
+          "page": 24
+        },
+        {
+          "key": "KM-06-KT05",
+          "title": "Use the service log as evidence",
+          "teachingText": "Link the incoming report to the job, the finding to an action and the action to a result. Include permissions, protection status, follow-up owner and recipients. Preserve the original entry with a dated correction when needed.",
+          "promptType": "Try it",
+          "prompt": "Draft a correction for a report that confuses acknowledgement with restoration.",
+          "page": 25
+        },
+        {
+          "key": "KM-06-KT06",
+          "title": "Choose a test that answers the question",
+          "teachingText": "A panel indication, a device response and the downstream effect are different observations. Select the approved test equipment for the specific device and record its identity, suitability and validity. A simulated input alone cannot prove physical response.",
+          "promptType": "Try it",
+          "prompt": "Mark the part of a smoke detector test that a software event cannot demonstrate.",
+          "page": 25
+        },
+        {
+          "key": "KM-06-KT07",
+          "title": "Diagnose before changing settings",
+          "teachingText": "Record the symptom before intervention. Compare with a known baseline. List plausible causes and one observation that would distinguish each. Track changes under configuration control. A cleared event can recur. Verify the relevant function and compare with the original concern.",
+          "promptType": "Try it",
+          "prompt": "A fault recurs each afternoon. Name two plausible causes and evidence to separate them.",
+          "page": 25
+        },
+        {
+          "key": "KM-06-KT08",
+          "title": "Verify a replacement",
+          "teachingText": "Appearance is weak evidence of compatibility. Confirm model, base, approval, configuration and version compatibility. Preserve the old and new asset IDs. Obtain the required retest and restoration evidence and route removed equipment into the authorised returns or disposal process.",
+          "promptType": "Try it",
+          "prompt": "Write the audit link between a retired asset and its successor.",
+          "page": 25
+        }
+      ],
+      "activity": {
+        "title": "The returning fault",
+        "scenario": "The same SD-02 fault appears at 14:00 on three days. It follows nearby building work. On two days an operator acknowledged it. The third log says “normal” without test evidence.",
+        "workedExample": "Suppose R1 devices A and B both record a fault at 13:01 and R2 device C stays normal. A shared R1 condition is plausible. Compare route changes, supply events and timing. A pair of coincident records alone cannot identify the defective item.",
+        "questions": [
+          "Give two plausible explanations and evidence for each.",
+          "Why is immediate replacement poorly justified?",
+          "What would support closure?"
+        ],
+        "submission": "Fault timeline and a hypothesis table with evidence for and against each cause."
+      }
+    },
+    {
+      "module": "KM-07",
+      "curriculumModule": "KM-07",
+      "title": "Commissioning and handover",
+      "section": "Knowledge",
+      "credits": 10,
+      "goal": "Turn approved intent into witnessed tests and a defensible account of outstanding work.",
+      "guidance": "Use the topic codes to find the corresponding source material. Write your responses in your study journal.",
+      "learnerPage": 27,
+      "lessons": [
+        {
+          "key": "KM-07-KT01",
+          "title": "Define acceptance and accountability",
+          "teachingText": "Commissioning checks the installed system against the agreed design and applicable requirements. Identify who has authority to test, witness, accept deviations and receive records. Professional indemnity may cover defined claims under policy terms. It cannot replace competence or objective evidence.",
+          "promptType": "Try it",
+          "prompt": "Identify who must clarify an undocumented change to a design assumption.",
+          "page": 27
+        },
+        {
+          "key": "KM-07-KT02",
+          "title": "Read the design as a test specification",
+          "teachingText": "Break the matrix into testable statements. Define preconditions, input, expected indication, required output, feedback and acceptance basis. State exceptions explicitly. If no result is specified, request clarification before claiming a pass.",
+          "promptType": "Try it",
+          "prompt": "Rewrite “works correctly” as one observable outcome for Reception.",
+          "page": 27
+        },
+        {
+          "key": "KM-07-KT03",
+          "title": "Reconcile installed equipment",
+          "teachingText": "Compare actual model, location, address, firmware and asset label with the controlled list. A valid functional result on the wrong point leaves the intended point unproven. Identify configuration dependencies before permitting the witness exercise.",
+          "promptType": "Try it",
+          "prompt": "Explain why two swapped room labels can misdirect response even when both detectors work.",
+          "page": 27
+        },
+        {
+          "key": "KM-07-KT04",
+          "title": "Record the entire chain",
+          "teachingText": "Agree the test scope and safeguards. Record observed states independently at each required endpoint. Include event identity and timing. Protect original failures and link retests. When a shared configuration changes, ask which earlier tests need repeating.",
+          "promptType": "Try it",
+          "prompt": "A BMS message appears but a specified plant feedback row is blank. Decide what remains open.",
+          "page": 27
+        },
+        {
+          "key": "KM-07-KT05",
+          "title": "Transfer understanding and custody",
+          "teachingText": "Handover includes current drawings, configuration references, test evidence, exceptions, manuals, training records and named recipients. Confirm the operator can locate information and report a problem. A receipt records delivery. Technical acceptance requires a separate authorised decision.",
+          "promptType": "Try it",
+          "prompt": "Prepare a teach-back question that tests whether the recipient can find and report an unresolved defect.",
+          "page": 28
+        }
+      ],
+      "activity": {
+        "title": "The missing witness",
+        "scenario": "A fictitious matrix expects Reception alarm text at the panel and a matching message at the BMS. The panel is correct. A BMS screenshot is cropped to “Alarm” and has no identifier. The client requests sign-off.",
+        "workedExample": "Consider an expected Z02 fault displayed as a Z01 fault. Record the observed Z01 text, mark the location mismatch, assign a correction owner and create a linked retest. A test record should show the failure even when the later test is successful.",
+        "questions": [
+          "Which result is supported?",
+          "What would make the BMS record usable?",
+          "What can a client legitimately acknowledge now?"
+        ],
+        "submission": "Witness matrix and a short client briefing that identifies the outstanding observation."
+      }
+    },
+    {
+      "module": "PM-01",
+      "curriculumModule": "PM-01",
+      "title": "Plan and demonstrate safe work",
+      "section": "Practical skills",
+      "credits": 1,
+      "goal": "Prepare a task briefing and demonstrate how to reject unsafe equipment using inert samples at floor level.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 30,
+      "lessons": [
+        {
+          "key": "PM-01-PS01",
+          "title": "Build a requirements register",
+          "teachingText": "Use a job card for detector installation above a public desk. With your facilitator, identify applicable legislation, site rules, equipment instructions and approval owners. Locate each relevant source and explain what changes in the proposed work.",
+          "promptType": "Evidence",
+          "prompt": "Submit a register with title, version, relevant provision, task implication and reviewer.",
+          "page": 30
+        },
+        {
+          "key": "PM-01-PS02",
+          "title": "Select PPE against a hazard",
+          "teachingText": "Use clean samples and a scenario involving flying debris and nearby visitors. Explain which exposure remains after the work is relocated. Check markings, damage, fit and compatibility. Have a partner challenge one choice.",
+          "promptType": "Evidence",
+          "prompt": "Record selection and limitations. Explain how visitors remain protected separately.",
+          "page": 30
+        },
+        {
+          "key": "PM-01-PS03",
+          "title": "Lead a short briefing",
+          "teachingText": "Assign roles for a controlled mock task. Explain boundaries, emergency contacts, reporting and stop conditions. Ask the listener to repeat the route for reporting damage. Change the access condition halfway through and brief again.",
+          "promptType": "Evidence",
+          "prompt": "Keep the two briefing versions and record what the listener initially missed.",
+          "page": 30
+        },
+        {
+          "key": "PM-01-PS04",
+          "title": "Position signs on a plan",
+          "teachingText": "Draw the public approach from two directions. Identify where a person can still choose an alternative route. Place appropriate sign symbols and a proposed physical separation. Keep the escape path available.",
+          "promptType": "Evidence",
+          "prompt": "Mark each decision point and justify why signage alone is insufficient.",
+          "page": 30
+        },
+        {
+          "key": "PM-01-PS05",
+          "title": "Inspect an access asset",
+          "teachingText": "Use photographs or a secured horizontal training sample. Match the asset ID to the inspection register. Review feet, rungs, rails and locking features. An unreadable identity or observed defect triggers referral under the site process. Do not climb.",
+          "promptType": "Evidence",
+          "prompt": "Write a defect report with ID, finding, location, time and recipient.",
+          "page": 31
+        },
+        {
+          "key": "PM-01-PS06",
+          "title": "Check rope records",
+          "teachingText": "Compare sample identification tags, stated purpose, history, inspection status and damage photographs with the manufacturer checklist. Separate material-handling items from life-safety equipment. Keep the exercise unloaded.",
+          "promptType": "Evidence",
+          "prompt": "Reject an untraceable sample in writing and explain why appearance alone is insufficient.",
+          "page": 31
+        },
+        {
+          "key": "PM-01-PS07",
+          "title": "Review collective protection",
+          "teachingText": "Mark exposed edges, openings and interrupted barriers on a drawing. Compare the proposal with the approved access plan. Ask who verifies that equipment is suitable and complete before use.",
+          "promptType": "Evidence",
+          "prompt": "Submit the annotated drawing and one unresolved question for the access planner.",
+          "page": 31
+        },
+        {
+          "key": "PM-01-PS08",
+          "title": "Review an elevated platform proposal",
+          "teachingText": "Use an equipment photograph and a site sketch. Identify competence records, overhead obstructions, ground conditions, public access, emergency arrangements and responsible operator. No platform operation is included.",
+          "promptType": "Evidence",
+          "prompt": "Produce a go-or-hold recommendation with evidence for each unresolved condition.",
+          "page": 31
+        },
+        {
+          "key": "PM-01-PS09",
+          "title": "Inspect a harness record",
+          "teachingText": "Read a sample inspection sheet alongside images of damaged webbing and an unreadable label. Explain why equipment compatibility, planned rescue and competent inspection must all be addressed. Use no load or suspension.",
+          "promptType": "Evidence",
+          "prompt": "Mark service status, missing information and escalation owner.",
+          "page": 32
+        },
+        {
+          "key": "PM-01-PS10",
+          "title": "Assess entry restrictions",
+          "teachingText": "Use a photograph of a narrow service pit with unknown atmosphere. Discuss an alternative method from outside. If entry is proposed, refer the entry assessment, permits, monitoring and rescue arrangements to the responsible team.",
+          "promptType": "Evidence",
+          "prompt": "Write an explicit hold instruction and identify the competent decision maker.",
+          "page": 32
+        },
+        {
+          "key": "PM-01-PS11",
+          "title": "Recognise electrical hazards",
+          "teachingText": "Review a diagram with mains, backup batteries and an external supply. Mark possible energy sources. Have a peer explain why an unlit display cannot verify isolation. Do not open or operate equipment.",
+          "promptType": "Evidence",
+          "prompt": "Submit the marked drawing and identify who may authorise electrical work.",
+          "page": 32
+        },
+        {
+          "key": "PM-01-PS12",
+          "title": "Revise the risk assessment",
+          "teachingText": "Introduce a new obstacle such as an occupied visitor queue. Reassess access and potential harm. Compare postponement, relocation and physical controls. Record how the responsible person would verify that residual risk is acceptable.",
+          "promptType": "Evidence",
+          "prompt": "Submit the original and revised decisions with owner and review trigger.",
+          "page": 32
+        },
+        {
+          "key": "PM-01-PS13",
+          "title": "Close the work area",
+          "teachingText": "Use a staged kit with one damaged item and one missing tool. Reconcile the issue sheet, separate defects, clear access and return permitted stock to its proper location. Report the missing item.",
+          "promptType": "Evidence",
+          "prompt": "Complete the return sheet and list unresolved risks at handover.",
+          "page": 33
+        }
+      ],
+      "activity": {
+        "title": "Stop and rebrief",
+        "scenario": "Issue a mock access card for ladder L7. The register names L8. A visitor enters the planned work area. The assistant asks whether a harness makes it acceptable to continue.",
+        "workedExample": "Demonstrate a hold by placing a “pending review” card beside an untraceable sample. Quote the observed ID, describe the conflicting record and refer it to the equipment custodian. Keep the physical sample out of use and obtain a signed disposition.",
+        "questions": [
+          "Demonstrate your first decision.",
+          "Explain the role of the harness.",
+          "Give a restart condition."
+        ],
+        "submission": "Observed briefing, equipment rejection and revised risk review."
+      }
+    },
+    {
+      "module": "PM-02",
+      "curriculumModule": "PM-02",
+      "title": "Interpret electrical measurements",
+      "section": "Practical skills",
+      "credits": 8,
+      "goal": "Use a virtual circuit or recorded readings to predict values and explain disagreements with observations.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 35,
+      "lessons": [
+        {
+          "key": "PM-02-PS01",
+          "title": "Convert quantities",
+          "teachingText": "Build a conversion sheet for 0.003 A, 36 mA, 4.7 kΩ and 2200 µF. Label the base unit and scale factor. Exchange sheets and reverse each conversion independently.",
+          "promptType": "Evidence",
+          "prompt": "Show the original quantity, conversion and unit. Explain how a factor of 1 000 can enter an estimate.",
+          "page": 35
+        },
+        {
+          "key": "PM-02-PS02",
+          "title": "Read a simulated meter",
+          "teachingText": "Compare screen A showing 24.0 V DC with B showing 24.0 mV DC and C showing 24.0 without a unit. Rank the usable voltages. Describe how you would check instrument suitability from its documentation.",
+          "promptType": "Evidence",
+          "prompt": "Attach a mode and range checklist. Flag the unusable record.",
+          "page": 35
+        },
+        {
+          "key": "PM-02-PS03",
+          "title": "Compare voltages",
+          "teachingText": "In a simulator place two ideal 500 Ω loads in series across 12 V. Predict equal drops. Change one to 1 000 Ω and use Vpart = Vsupply × Rpart / Rtotal. Compare the sum with the source.",
+          "promptType": "Evidence",
+          "prompt": "Draw the two virtual arrangements and list each predicted drop.",
+          "page": 35
+        },
+        {
+          "key": "PM-02-PS04",
+          "title": "Balance branch currents",
+          "teachingText": "A model shows a total of 85 mA. Two of three parallel branches draw 25 mA and 35 mA. Calculate the third. Compare with a saved third-branch reading of 20 mA from a different time.",
+          "promptType": "Evidence",
+          "prompt": "Reconcile the totals and request the missing simultaneous readings.",
+          "page": 35
+        },
+        {
+          "key": "PM-02-PS05",
+          "title": "Estimate a tolerance band",
+          "teachingText": "A simulated isolated resistor is marked 1 000 Ω ±5%. Calculate the limits. Compare 974 Ω and 1 060 Ω with those limits, assuming an ideal meter. Explain what additional uncertainty a real instrument introduces.",
+          "promptType": "Evidence",
+          "prompt": "Write a disposition for each reading and record the assumption.",
+          "page": 36
+        },
+        {
+          "key": "PM-02-PS06",
+          "title": "Compare relay specifications",
+          "teachingText": "A model asks for a 24 V DC command and a specified signal contact. Card A lists only 24 V DC coil. Card B lists only the contact rating. Split the input and output requirements. Request the missing duty, isolation and compatibility data.",
+          "promptType": "Evidence",
+          "prompt": "Produce a selection matrix. Do not approve an incomplete card.",
+          "page": 36
+        },
+        {
+          "key": "PM-02-PS07",
+          "title": "Model transformation",
+          "teachingText": "Use a virtual transformer with 200 primary turns, 100 secondary turns and 12 V AC input. Predict ideal output. Change only the secondary to 50 turns. Explain the missing function if a load requires DC.",
+          "promptType": "Evidence",
+          "prompt": "Attach both calculations and identify why neither result establishes suitability for a real load.",
+          "page": 36
+        },
+        {
+          "key": "PM-02-PS08",
+          "title": "Interpret a coil trace",
+          "teachingText": "The virtual command is on at second 1. Coil feedback changes at second 2. Contact feedback remains unchanged. Draw the three traces. Identify the last confirmed observation and two possible causes of the missing response.",
+          "promptType": "Evidence",
+          "prompt": "Record a hypothesis and the independent evidence needed to distinguish it.",
+          "page": 36
+        },
+        {
+          "key": "PM-02-PS09",
+          "title": "Compare discharge curves",
+          "teachingText": "Use software with R = 10 kΩ and C = 100 µF. Calculate R × C in seconds. Repeat at 200 µF. Mark the slower curve. Never treat the model as a safe discharge time for physical equipment.",
+          "promptType": "Evidence",
+          "prompt": "Submit both time constants and state what the ideal model omits.",
+          "page": 37
+        },
+        {
+          "key": "PM-02-PS10",
+          "title": "Read a diode model",
+          "teachingText": "Use a virtual current-limited diode circuit. Compare the ideal forward and reverse states at the same supply magnitude. Explain the role of polarity and why a real device requires a data sheet.",
+          "promptType": "Evidence",
+          "prompt": "Sketch both model states and name one limitation of an ideal diode.",
+          "page": 37
+        }
+      ],
+      "activity": {
+        "title": "Reconcile the bench sheet",
+        "scenario": "Virtual source 9 V. Two 150 Ω resistors in series. Screen A reads 0.030 A. Screen B reads 30 mA. Screen C reads 30 A.",
+        "workedExample": "For 6 V across 300 Ω, the prediction is 6/300 = 0.020 A = 20 mA. Compare the same function and circuit state. A factor-of-1 000 discrepancy suggests a unit or transcription problem worth checking before diagnosing a fault.",
+        "questions": [
+          "What current and voltage drops do you predict?",
+          "Which screens agree with the model?",
+          "If one resistor becomes 300 Ω, what changes?"
+        ],
+        "submission": "Virtual measurement sheet with model, observation, difference and reason."
+      }
+    },
+    {
+      "module": "PM-03",
+      "curriculumModule": "PM-03",
+      "title": "Run a technical handover",
+      "section": "Practical skills",
+      "credits": 1,
+      "goal": "Organise a job, relay an event accurately and leave a clear record for the receiving team.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 39,
+      "lessons": [
+        {
+          "key": "PM-03-PS01",
+          "title": "Schedule a two-person job",
+          "teachingText": "Prepare a job card for a drawing check at Reception. Assign a lead, assistant, materials, instrument checks, transport readiness, access confirmation and hold points. A revised drawing arrives before departure. Record its issue.",
+          "promptType": "Evidence",
+          "prompt": "Submit a timed plan with the superseded drawing clearly withdrawn from the working set.",
+          "page": 39
+        },
+        {
+          "key": "PM-03-PS01",
+          "title": "Practise closed-loop communication",
+          "teachingText": "One person sees “SD-02 Z02 fault 09:14”. The receiver repeats “Z01 fire”. Correct both errors, request a fresh read-back and confirm who records the outstanding action. Rotate roles.",
+          "promptType": "Evidence",
+          "prompt": "Submit a four-line transcript indicating the corrected location and event type.",
+          "page": 39
+        },
+        {
+          "key": "PM-03-PS01",
+          "title": "Handle a client query",
+          "teachingText": "A client asks for a photograph sent to a personal phone and a completion certificate before verification. Use the approved reporting channel, explain the outstanding review and agree a follow-up time. Record the request neutrally.",
+          "promptType": "Evidence",
+          "prompt": "Produce a short client response and a separate internal action entry.",
+          "page": 39
+        },
+        {
+          "key": "PM-03-PS01",
+          "title": "Reconcile the job card",
+          "teachingText": "The team planned to check six labels. Four match, one is missing and one cannot be accessed. Set out verified quantities and dependencies. Hand back equipment and identify what needs to be booked again.",
+          "promptType": "Evidence",
+          "prompt": "Give the next shift one clear action per outstanding label. Obtain a read-back.",
+          "page": 39
+        }
+      ],
+      "activity": {
+        "title": "Close a partially complete job",
+        "scenario": "A shift had eight labels to compare. Five matched. Two are unreadable and one room was inaccessible. A colleague wants to report eight completed.",
+        "workedExample": "For a separate job with three matches and one discrepancy, record “4 reviewed, 3 matched, 1 open”. Index the discrepancy, name the owner and set a review time. A count of visits cannot express acceptance.",
+        "questions": [
+          "State three counts for this job.",
+          "Draft the next action.",
+          "Demonstrate handover."
+        ],
+        "submission": "Job card, client update and witnessed read-back."
+      }
+    },
+    {
+      "module": "PM-04",
+      "curriculumModule": "PM-04",
+      "title": "Prepare and inspect a training installation",
+      "section": "Practical skills",
+      "credits": 10,
+      "goal": "Translate an approved mock schedule into a labelled, disconnected training-board layout and an inspection record.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 41,
+      "lessons": [
+        {
+          "key": "PM-04-PS01",
+          "title": "Compare detection scenarios",
+          "teachingText": "Use three written cases involving slow smoke development, a dusty workshop and rapidly developing heat. Describe which phenomena are present, possible nuisance sources and what the designer must confirm. Use no flame, smoke or aerosol.",
+          "promptType": "Evidence",
+          "prompt": "Submit a selection rationale with at least one rejected assumption per case.",
+          "page": 41
+        },
+        {
+          "key": "PM-04-PS02",
+          "title": "Review a route for interference",
+          "teachingText": "Mark on a paper plan where a signal route approaches motor equipment. Compare the drawing with supplied routing requirements. Record questions about segregation and crossing details for the designer.",
+          "promptType": "Evidence",
+          "prompt": "Submit a marked route review with a reference for each finding.",
+          "page": 41
+        },
+        {
+          "key": "PM-04-PS03",
+          "title": "Prepare the toolkit",
+          "teachingText": "On a floor-level bench identify the hand tools suitable for a disconnected sample. Match tool sizes to the sample and inspect them. Use photographs for powered equipment. Reject any item with suspect insulation or missing protection.",
+          "promptType": "Evidence",
+          "prompt": "Record tool ID, intended use, condition and disposition.",
+          "page": 41
+        },
+        {
+          "key": "PM-04-PS04",
+          "title": "Lay out cable supports",
+          "teachingText": "Use dummy route markers and a sample substrate card. Select candidate supports from a supplied approved schedule. Label corners, transitions and penetrations. State what must be inspected before concealment.",
+          "promptType": "Evidence",
+          "prompt": "Produce a route sketch and quantities list. Identify any unverified substrate.",
+          "page": 41
+        },
+        {
+          "key": "PM-04-PS05",
+          "title": "Position a device mock-up",
+          "teachingText": "Place removable paper templates on a board according to the provided training drawing. Align the ID, orientation and access side. Introduce a mock obstruction. Record the difference and request an authorised decision.",
+          "promptType": "Evidence",
+          "prompt": "Provide an annotated before-and-after sketch without modifying the approved design.",
+          "page": 42
+        },
+        {
+          "key": "PM-04-PS06",
+          "title": "Demonstrate conductor identification",
+          "teachingText": "Use a disconnected training strip and pre-prepared dummy leads with matching end labels. Under supervision demonstrate cable identification, support and a sample termination to the training equipment instructions. No powered circuit is involved.",
+          "promptType": "Evidence",
+          "prompt": "Have the facilitator observe traceability, workmanship and independent end-to-end identification.",
+          "page": 42
+        },
+        {
+          "key": "PM-04-PS07",
+          "title": "Create an offline point list",
+          "teachingText": "Use a spreadsheet with point ID, type, room, zone and text. Enter two training points. Duplicate one identifier and demonstrate how the register detects the conflict. Keep changes entirely offline.",
+          "promptType": "Evidence",
+          "prompt": "Retain the validation report and corrected revision with change history.",
+          "page": 42
+        },
+        {
+          "key": "PM-04-PS08",
+          "title": "Plan inspections",
+          "teachingText": "Order the drawing review, materials issue, access briefing, route inspection, label checks and documentation. Identify which evidence would become difficult to recover after a ceiling closes.",
+          "promptType": "Evidence",
+          "prompt": "Submit a task sequence with at least two inspection hold points.",
+          "page": 42
+        },
+        {
+          "key": "PM-04-PS09",
+          "title": "Check design intent",
+          "teachingText": "Compare the schedule with actual room labels from a cutaway. Discover a manual call point described as a smoke detector. Explain which documents must be reconciled and who approves the change.",
+          "promptType": "Evidence",
+          "prompt": "Raise a technical query citing drawing revision, point ID and proposed review owner.",
+          "page": 43
+        },
+        {
+          "key": "PM-04-PS10",
+          "title": "Review a wireless proposal",
+          "teachingText": "A baseline radio survey predates the installation of metal partitions. Mark changed paths and review the planned supervision and battery records. Ask a competent specialist for updated verification under the changed conditions.",
+          "promptType": "Evidence",
+          "prompt": "Submit a survey change request. Do not infer coverage from a single successful message.",
+          "page": 43
+        }
+      ],
+      "activity": {
+        "title": "Inspect the mock-up",
+        "scenario": "On an unpowered board, the approved mock drawing places a red card A at the left and blue card B at the right. Labels are swapped. The support record is absent. One dummy lead has no end label.",
+        "workedExample": "On a second example the drawing calls for marker C4 at position 3. The sample shows C4 at position 2. Keep both observations and the drawing revision. Obtain direction before changing the sample and document the recheck.",
+        "questions": [
+          "Demonstrate three checks before acceptance.",
+          "Which evidence cannot be recovered from a signal screenshot?",
+          "Demonstrate a controlled correction."
+        ],
+        "submission": "Observed disconnected board exercise and an inspection sheet."
+      }
+    },
+    {
+      "module": "PM-05",
+      "curriculumModule": "PM-05",
+      "title": "Develop and review a design portfolio",
+      "section": "Practical skills",
+      "credits": 10,
+      "goal": "Produce a concept design with a brief, assumptions, calculations and an independent review trail.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 45,
+      "lessons": [
+        {
+          "key": "PM-05-PS01",
+          "title": "Interview the stakeholders",
+          "teachingText": "Take turns as designer, facilities manager and occupant representative. Establish use, constraints, actual escape arrangements, desired protection, accessibility, approvals and document ownership. Read the brief back and identify disagreements.",
+          "promptType": "Evidence",
+          "prompt": "Submit signed-off classroom minutes and a list of assumptions requiring site verification.",
+          "page": 45
+        },
+        {
+          "key": "PM-05-PS01",
+          "title": "Compare three occupancies",
+          "teachingText": "Use a hotel with sleeping guests and voice messages, a hospital with assisted movement and a data facility with ceiling and floor voids. Compare life risks, continuity, staffing and interfaces. Refer evacuation strategy to the authorised design team.",
+          "promptType": "Evidence",
+          "prompt": "Write three separate briefs. Explain why a common floor area does not justify identical designs.",
+          "page": 45
+        },
+        {
+          "key": "PM-05-PS01",
+          "title": "Draw functional options",
+          "teachingText": "Produce a conventional zone sketch, a single-loop addressable option and a multiple-loop option. Give every symbol a legend. Maintain an equipment schedule and draft bill of materials. Keep geometry and coverage provisional until verified.",
+          "promptType": "Evidence",
+          "prompt": "Cross-reference each item between the plan, schedule and quantities list.",
+          "page": 45
+        },
+        {
+          "key": "PM-05-PS01",
+          "title": "Evaluate coverage and special systems",
+          "teachingText": "With a qualified designer identify applicable criteria for mounting height, spacing, travel, sound and visual warning. Review beam sight lines and model aspirating sampling for room and voids with approved software where available. Record missing inputs separately.",
+          "promptType": "Evidence",
+          "prompt": "Submit an annotated proposal, assumptions and software report or a list of checks still outstanding.",
+          "page": 45
+        },
+        {
+          "key": "PM-05-PS01",
+          "title": "Calculate power demand",
+          "teachingText": "For an illustrative model use 20 points drawing 2 mA each and two interfaces drawing 15 mA each in the same state. Add the currents. Repeat if every point rises to 4 mA. Identify other loads and margins needed for a real design.",
+          "promptType": "Evidence",
+          "prompt": "Show two totals and prepare a separate standby and alarm capacity worksheet.",
+          "page": 46
+        },
+        {
+          "key": "PM-05-PS01",
+          "title": "Define cause and effect",
+          "teachingText": "Draw columns for input, condition, required panel state, local indication, BMS message, external interface, confirmation and witness. Distinguish a monitoring receipt from a plant response. Mark any suppression interface for specialist review only.",
+          "promptType": "Evidence",
+          "prompt": "Deliver a two-row matrix with one independent observation for each required result.",
+          "page": 46
+        },
+        {
+          "key": "PM-05-PS01",
+          "title": "Check the proposal",
+          "teachingText": "Exchange packs. Reconcile drawing references, revision dates, categories, legislation and by-law register, relevant standards, designer responsibility and exclusions. Mark one missing acceptance criterion and request evidence.",
+          "promptType": "Evidence",
+          "prompt": "Issue review comments with owner, corrective action, revision and closure status.",
+          "page": 46
+        }
+      ],
+      "activity": {
+        "title": "Check a concept calculation",
+        "scenario": "For arithmetic practice only, a model draws 0.12 A in standby for 10 h, then a total of 0.60 A for 0.5 h in alarm. Two scheduled interfaces are absent from the drawing.",
+        "workedExample": "A separate example uses 0.20 A for 5 h and 1.0 A for 0.25 h. Ideal charge is 0.20 × 5 + 1.0 × 0.25 = 1.25 Ah. These durations and currents are invented. Real selection needs applicable duration, load data, margins, temperature, ageing, charging and manufacturer checks.",
+        "questions": [
+          "Compute the ideal charge in the case.",
+          "Can you select a battery from that alone?",
+          "Calculate the point and interface totals in the earlier studio exercise."
+        ],
+        "submission": "Versioned load sheet, design query and corrected schedule proposal."
+      }
+    },
+    {
+      "module": "PM-06",
+      "curriculumModule": "PM-06",
+      "title": "Investigate and document maintenance",
+      "section": "Practical skills",
+      "credits": 10,
+      "goal": "Use a controlled fault case to distinguish symptoms, test evidence, repair proposals and service closure.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 48,
+      "lessons": [
+        {
+          "key": "PM-06-PS01",
+          "title": "Localise a reported problem",
+          "teachingText": "Use a printed topology showing A and B on route R1 and C on R2. A and B report faults at the same time. Compare cable records, recent building works and event times. Consider common causes before separate device failures.",
+          "promptType": "Evidence",
+          "prompt": "Sketch the suspected shared section and one alternative explanation.",
+          "page": 48
+        },
+        {
+          "key": "PM-06-PS02",
+          "title": "Review battery evidence",
+          "teachingText": "Compare a nominal voltage label with a dated capacity record and test conditions. One unit lacks an installation date. Explain why the incomplete history reduces confidence. Use records only.",
+          "promptType": "Evidence",
+          "prompt": "Draft an evidence request including battery ID, history and approved test results.",
+          "page": 48
+        },
+        {
+          "key": "PM-06-PS03",
+          "title": "Review the supply",
+          "teachingText": "Compare virtual readings from one operating state. Source 24.0 V, remote 23.5 V. A later trace gives source 24.0 V, remote 21.8 V. Calculate the change in difference. Consider loading, measurement and connection evidence.",
+          "promptType": "Evidence",
+          "prompt": "Submit calculations and the next information request without declaring an unverified component failure.",
+          "page": 48
+        },
+        {
+          "key": "PM-06-PS04",
+          "title": "Select test equipment",
+          "teachingText": "Given a generic multimeter, model-specific functional tester and event log, describe what each can establish. Confirm compatibility and service status using supplied sheets. A tester without its required validity record is withheld.",
+          "promptType": "Evidence",
+          "prompt": "Create an equipment register linking each instrument to its purpose and evidence.",
+          "page": 48
+        },
+        {
+          "key": "PM-06-PS05",
+          "title": "Plan cleaning",
+          "teachingText": "Using two manufacturer instruction extracts supplied by the facilitator, compare permitted cleaning, restrictions and verification. If the correct model sheet is unavailable, document the hold. Use no substances on live devices.",
+          "promptType": "Evidence",
+          "prompt": "Produce a model-specific work brief with method reference and post-service check.",
+          "page": 49
+        },
+        {
+          "key": "PM-06-PS06",
+          "title": "Write the service record",
+          "teachingText": "Enter asset, fault report, permissions, initial condition, evidence reviewed, action, outstanding effects and next review. Ask another learner to reconstruct the work from the entry alone.",
+          "promptType": "Evidence",
+          "prompt": "Keep the original entry and the dated clarification requested by the reviewer.",
+          "page": 49
+        },
+        {
+          "key": "PM-06-PS07",
+          "title": "Replay a detector fault",
+          "teachingText": "Select SD-02 in the training model or use the supplied event transcript. Compare the active and acknowledged states. Relate a later apparent restoration to the independent evidence needed for a physical repair.",
+          "promptType": "Evidence",
+          "prompt": "Build a chronology showing what changed and what remained unproven.",
+          "page": 49
+        },
+        {
+          "key": "PM-06-PS08",
+          "title": "Review a proposed replacement",
+          "teachingText": "Use fictional stock cards. The suggested replacement matches the housing but has a different interface version. Obtain written compatibility evidence or record a hold. Specify documentation and retest needs.",
+          "promptType": "Evidence",
+          "prompt": "Submit a proposed change record linking old ID, new ID, approval, verification and disposal.",
+          "page": 49
+        }
+      ],
+      "activity": {
+        "title": "A replacement request",
+        "scenario": "A stores note proposes head H2 for base B1 because it fits. No compatibility sheet is supplied. A simulation shows SD-02 acknowledged. The job is marked closed.",
+        "workedExample": "In an example, a service entry reads “tested” but omits asset ID and method. Retain the entry, request attributable evidence, and reopen the review if verification cannot be established. A later test becomes a new dated record.",
+        "questions": [
+          "Demonstrate the stores decision.",
+          "Calculate the change in source-to-remote difference from PS03.",
+          "What exactly can be signed on the current evidence?"
+        ],
+        "submission": "Compatibility query, event log and outstanding-service report."
+      }
+    },
+    {
+      "module": "PM-07",
+      "curriculumModule": "PM-07",
+      "title": "Witness a commissioning exercise",
+      "section": "Practical skills",
+      "credits": 10,
+      "goal": "Prepare a test matrix, record observed outcomes and decide whether the evidence supports handover.",
+      "guidance": "Training equipment and models only. Work under supervision. Record actual observations and identify any physical skills still to demonstrate.",
+      "learnerPage": 51,
+      "lessons": [
+        {
+          "key": "PM-07-PS01",
+          "title": "Agree the roles",
+          "teachingText": "Assign a test lead, observer, operator and client representative. Identify authority to proceed, who handles unexpected events, who accepts changes and who signs for receipt. Review professional indemnity scope as a document-checking exercise.",
+          "promptType": "Evidence",
+          "prompt": "Record scope, exclusions, responsible people and the conditions that pause the exercise.",
+          "page": 51
+        },
+        {
+          "key": "PM-07-PS02",
+          "title": "Extract expected results",
+          "teachingText": "Read the mock design before viewing the event log. Write expectations for MCP-01 and SD-02. Give every required indication its own column. Identify the design owner for unclear requirements.",
+          "promptType": "Evidence",
+          "prompt": "Submit the versioned expectation sheet before the observed results are revealed.",
+          "page": 51
+        },
+        {
+          "key": "PM-07-PS03",
+          "title": "Reconcile point identities",
+          "teachingText": "Compare the device list, drawing and offline configuration. One record calls Z02 “Reception”. Identify affected test rows and explain why a successful signal alone cannot resolve the location discrepancy.",
+          "promptType": "Evidence",
+          "prompt": "Prepare an exception record and identify which tests need review after correction.",
+          "page": 51
+        },
+        {
+          "key": "PM-07-PS04",
+          "title": "Witness and repeat",
+          "teachingText": "Use the lab or transcript. Have the witness record the displayed result without reading their partner’s expected text. Compare results, preserve the original mismatch and propose a controlled retest after correction. Include dependent displays.",
+          "promptType": "Evidence",
+          "prompt": "Deliver an observed matrix, exception register and linked retest row. Do not overwrite a failure.",
+          "page": 51
+        },
+        {
+          "key": "PM-07-PS05",
+          "title": "Practise handover",
+          "teachingText": "Compile drawing index, asset register, approved results, outstanding defects, manuals, configuration reference and training register. Ask the operator to locate a fault record and explain the reporting route.",
+          "promptType": "Evidence",
+          "prompt": "Record the operator response, outstanding training and separate signatures for receipt and technical review.",
+          "page": 52
+        }
+      ],
+      "activity": {
+        "title": "Witness an incorrect location",
+        "scenario": "Matrix R2 expects MCP-01 alarm in Reception at both displays. Panel reads Reception. BMS reads Server room. A later note says “changed”.",
+        "workedExample": "Split the test into identity, type and location. If a message contains the correct ID but lacks the room, record the ID match and location gap separately. Other passed fields cannot supply missing location evidence.",
+        "questions": [
+          "Record the first test result.",
+          "Is “changed” enough to close it?",
+          "Demonstrate the client discussion."
+        ],
+        "submission": "Original and linked retest sheets, defect log and handover index."
+      }
+    },
+    {
+      "module": "WM-01",
+      "curriculumModule": "WM-01",
+      "title": "Workplace safety and first aid readiness",
+      "section": "Work experience",
+      "credits": 1,
+      "goal": "Show what you assessed, which controls you applied and where your authority ended.",
+      "guidance": "Use the matching workplace sheet for each experience. Claim only work you actually observed, assisted with or performed within your authority.",
+      "learnerPage": 54,
+      "lessons": [
+        {
+          "key": "WM-01-WE01",
+          "title": "Prepare the work area",
+          "teachingText": "Before a permitted task, walk the area with your supervisor. Produce your own risk assessment. Identify public exposure, equipment condition, handling risks and any specialist classification. Document how PPE, safe lifting and the work boundary were verified. For hazardous locations obtain specialist direction before any access.",
+          "promptType": "Evidence",
+          "prompt": "Attach the assessment and supervisor observations for each claimed task. Describe one recommendation that altered the plan.",
+          "page": 54
+        },
+        {
+          "key": "WM-01-WE02",
+          "title": "Observe access and tool checks",
+          "teachingText": "Observe and assist a competent person checking access equipment, protective clothing, extension leads, powered tools and hand tools. Reconcile identifiers and results. Record only the actions you performed. Any height work requires separate competence and authorisation.",
+          "promptType": "Evidence",
+          "prompt": "Give an individual condition report for each asset type. Explain one acceptance or withdrawal decision.",
+          "page": 54
+        },
+        {
+          "key": "WM-01-WE03",
+          "title": "Check first aid arrangements",
+          "teachingText": "With the responsible person review the vehicle kit, stock condition and applicable workplace checklist. Record who can administer first aid, your own training limits and the emergency notification process. Use a supervised rehearsal for discussion. Avoid patient details.",
+          "promptType": "Evidence",
+          "prompt": "Attach the inventory, gap report, scope statement and an accident-response communication record.",
+          "page": 54
+        }
+      ],
+      "activity": {
+        "title": "A changed workplace",
+        "scenario": "A mentor has approved a ground-level documentation check. A colleague asks you to retrieve a serial number above a suspended ceiling. The permit and induction cover floor-level work only.",
+        "workedExample": "A useful entry distinguishes “observed the supervisor check the tool register” from “personally compared asset T6 to the issue log”. Attach the relevant register reference and ask the supervisor to verify the described contribution only.",
+        "questions": [
+          "What changes immediately?",
+          "Which evidence belongs to your own work?",
+          "What first aid information belongs in the record?"
+        ],
+        "submission": "Risk assessment, asset checks and readiness review linked to the three workplace sheets."
+      }
+    },
+    {
+      "module": "WM-02",
+      "curriculumModule": "WM-03",
+      "title": "Installation work experience",
+      "section": "Work experience",
+      "credits": 13,
+      "goal": "Connect the approved installation documents to inspected work across five system types.",
+      "guidance": "SAQA WM-02 corresponds by subject to the supplied curriculum §3C WM-03. Retain the original code on evidence and verify the mapping before formal submission.",
+      "learnerPage": 56,
+      "lessons": [
+        {
+          "key": "WM-03-WE01",
+          "title": "Conventional installation",
+          "teachingText": "Work within your authorised role on a supervised installation. Reconcile the approved circuit and area schedule with installed devices. Ask the supervisor to identify the evidence for cable supports, barriers and end-of-line arrangements. Record the inspections before concealment.",
+          "promptType": "Evidence",
+          "prompt": "Index materials, drawings, permitted installation images and the supervisor’s conformity review. Identify any outstanding inspection.",
+          "page": 56
+        },
+        {
+          "key": "WM-03-WE02",
+          "title": "Addressable installation",
+          "teachingText": "Under supervision relate physical labels to panel, loop and point records. Review approved network scope and dependencies with the installer. Document assigned installation work and verify the as-built record against the job. Exclude credentials and sensitive network details.",
+          "promptType": "Evidence",
+          "prompt": "Submit the equipment and layout pack, approved images, verification report and redacted networking narrative.",
+          "page": 56
+        },
+        {
+          "key": "WM-03-WE03",
+          "title": "Aspirating detection",
+          "teachingText": "Follow the authorised installer’s work against the approved sampling design. Identify which spaces each sampling branch represents. Record your contribution and any variation from the specified pipe route, labels, supports, detector and power unit.",
+          "promptType": "Evidence",
+          "prompt": "Link the drawing revision, material list, approved photographs and equipment report to supervisor verification.",
+          "page": 56
+        },
+        {
+          "key": "WM-03-WE04",
+          "title": "Extinguishant interfaces",
+          "teachingText": "Follow the specialist’s agreed boundary for supervised installation work. Distinguish detection equipment from releasing equipment in the controlled records. Describe your permitted contribution and the specialist approvals required. Do not operate, interfere with or simulate a real release circuit.",
+          "promptType": "Evidence",
+          "prompt": "Provide authorised, redacted installation evidence, drawing, materials and specialist review. Record excluded work honestly.",
+          "page": 56
+        },
+        {
+          "key": "WM-03-WE05",
+          "title": "Hazardous area installation",
+          "teachingText": "Obtain the responsible specialist’s approval for the learner role and permitted work location. Review the area classification, equipment schedule and inspection requirements with them. Record the work actually authorised and completed. Keep restricted images within approved custody.",
+          "promptType": "Evidence",
+          "prompt": "Link materials, as-built layout, equipment suitability record and specialist inspection evidence. Flag any required exposure still pending.",
+          "page": 57
+        }
+      ],
+      "activity": {
+        "title": "An as-built mismatch",
+        "scenario": "A permitted installation record lists 16 points. An inspection drawing shows 15. The interface record is restricted and the learner assisted only with approved label verification.",
+        "workedExample": "For a separate case the drawing lists 12 supports and the issue register shows 14 supplied. Record 14 issued. Use the inspected as-built record for the installed count and reconcile spares separately. Stock movement alone cannot settle the discrepancy.",
+        "questions": [
+          "How do you reconcile the missing point?",
+          "How should restricted evidence be handled?",
+          "Can this job alone prove all five installation experiences?"
+        ],
+        "submission": "As-built reconciliation and a five-system exposure tracker."
+      }
+    },
+    {
+      "module": "WM-03",
+      "curriculumModule": "WM-02",
+      "title": "Workplace communication and records",
+      "section": "Work experience",
+      "credits": 1,
+      "goal": "Demonstrate how controlled documents, written instructions and professional communication support safe work.",
+      "guidance": "SAQA WM-03 corresponds by subject to the supplied curriculum §3C WM-02. Retain the original code on evidence and verify the mapping before formal submission.",
+      "learnerPage": 59,
+      "lessons": [
+        {
+          "key": "WM-02-WE01",
+          "title": "Follow a document through the business",
+          "teachingText": "Trace a tool from store issue to return. Compare the issue register with actual custody, condition and storage. Check which controlled documents the installation and maintenance teams use and who withdraws old revisions.",
+          "promptType": "Evidence",
+          "prompt": "Attach an authorised sample, a description of tool control and a practical improvement with an owner.",
+          "page": 59
+        },
+        {
+          "key": "WM-02-WE02",
+          "title": "Check the ladder register",
+          "teachingText": "With the person responsible, match an asset label to its register entry. Review inspection history and how damage is recorded and communicated. A current date cannot cancel new damage. Avoid using any questionable equipment.",
+          "promptType": "Evidence",
+          "prompt": "Provide a register review and a separate damage report. Label any classroom example as simulated.",
+          "page": 59
+        },
+        {
+          "key": "WM-02-WE03",
+          "title": "Evaluate a local risk assessment",
+          "teachingText": "Compare one signed assessment with actual conditions before work. Ask how public movement, nearby activities or changed access affect the task. Complete a site-specific assessment and obtain review from the responsible person.",
+          "promptType": "Evidence",
+          "prompt": "Record the changed condition, revised control, responsible person and review time.",
+          "page": 59
+        },
+        {
+          "key": "WM-02-WE04",
+          "title": "Write for a specific reader",
+          "teachingText": "Prepare a real, permitted communication such as a technical query, job update or request for access. Match formality and detail to the recipient. Ask the receiver to identify the action and due date without prompting.",
+          "promptType": "Evidence",
+          "prompt": "Submit a redacted copy and a note on how understanding was confirmed.",
+          "page": 59
+        },
+        {
+          "key": "WM-02-WE05",
+          "title": "Practise professional etiquette",
+          "teachingText": "Observe an interaction where technical work disrupts someone’s normal routine. Request permission before entering a workspace. Confirm the impact and agreed contact. Record how a disagreement was resolved without sharing unnecessary personal details.",
+          "promptType": "Evidence",
+          "prompt": "Provide two examples of professional behaviour and explain their effect on cooperation.",
+          "page": 60
+        }
+      ],
+      "activity": {
+        "title": "A damaged ladder with a valid date",
+        "scenario": "An inspection record is in date. A newly reported defect is missing from it. A team member asks you to remove the report until the next audit.",
+        "workedExample": "An auditable correction says “Asset L3. Defect reported 11:05. Custodian informed 11:08. Use withheld pending review. Original issue record retained.” The sequence makes the new observation visible.",
+        "questions": [
+          "What matters more than the inspection date?",
+          "What should the written report contain?",
+          "Demonstrate professional disagreement."
+        ],
+        "submission": "Redacted correspondence, register review and follow-up entry."
+      }
+    },
+    {
+      "module": "WM-04",
+      "curriculumModule": "WM-04",
+      "title": "Design work experience",
+      "section": "Work experience",
+      "credits": 11,
+      "goal": "Assist a qualified designer with three different building uses and independently review a design record.",
+      "guidance": "Use the matching workplace sheet for each experience. Claim only work you actually observed, assisted with or performed within your authority.",
+      "learnerPage": 62,
+      "lessons": [
+        {
+          "key": "WM-04-WE01",
+          "title": "Compare three real briefs",
+          "teachingText": "Observe and assist a qualified designer on at least three different building types and uses. Compare occupancy, hazards, evacuation assumptions, categories, technologies and equipment. Record what the designer decided and the part you contributed.",
+          "promptType": "Evidence",
+          "prompt": "Submit a three-case comparison with source references and reviewer comments. Simulated briefs are rehearsal only.",
+          "page": 62
+        },
+        {
+          "key": "WM-04-WE02",
+          "title": "Prepare the design file",
+          "teachingText": "Record stakeholder interviews, assumptions, site dimensions, applicable standards and by-laws with editions, specifications, drawings, interfaces, calculations and issue history. Flag decisions requiring specialist approval. Reconcile revision identifiers throughout.",
+          "promptType": "Evidence",
+          "prompt": "Provide interview records, controlled design documents, specification and a requirements register.",
+          "page": 62
+        },
+        {
+          "key": "WM-04-WE03",
+          "title": "Review another design",
+          "teachingText": "Under direction examine another person’s design. Follow one requirement through the brief, drawing and schedule. Review the relevant standard and local requirements with the designer. Mark deviations as findings for review, retaining the original record.",
+          "promptType": "Evidence",
+          "prompt": "Submit annotated review comments, the reference list, response and outstanding disposition.",
+          "page": 62
+        }
+      ],
+      "activity": {
+        "title": "Three briefs under review",
+        "scenario": "The portfolio contains a hotel brief, a second hotel with a different paint scheme and a data centre brief. The hospital review is outstanding. One drawing uses an older revision of the brief.",
+        "workedExample": "A useful comparison states “Hotel H, sleeping guests, staff response assumptions under review. Data centre D, high airflow, void survey missing.” It connects use and a design decision. A list of addresses alone shows little about differences in use.",
+        "questions": [
+          "Does this demonstrate three distinct uses?",
+          "How should the older revision be treated?",
+          "What evidence demonstrates your review of another person’s design?"
+        ],
+        "submission": "Three-brief comparison, requirements register and independently checked drawing."
+      }
+    },
+    {
+      "module": "WM-05",
+      "curriculumModule": "WM-05",
+      "title": "Maintenance work experience",
+      "section": "Work experience",
+      "credits": 12,
+      "goal": "Observe and assist a competent maintainer and produce a traceable history across four technologies.",
+      "guidance": "Use the matching workplace sheet for each experience. Claim only work you actually observed, assisted with or performed within your authority.",
+      "learnerPage": 64,
+      "lessons": [
+        {
+          "key": "WM-05-WE01",
+          "title": "Conventional equipment",
+          "teachingText": "Review the previous service and agree the scope with the maintainer. Observe how circuit identity and affected area are established. Record authorised assistance, findings, equipment used and the final protection status communicated by the responsible person.",
+          "promptType": "Evidence",
+          "prompt": "Provide pre-service interview notes and a chronological account. Link an outstanding issue to the next visit.",
+          "page": 64
+        },
+        {
+          "key": "WM-05-WE02",
+          "title": "Extinguishant detection",
+          "teachingText": "Identify the responsible specialist and boundaries. Observe how they coordinate permitted maintenance, monitor impacts and account for system status afterwards. Record only approved assistance. Never operate releasing controls as part of this exercise.",
+          "promptType": "Evidence",
+          "prompt": "Submit the briefing record, observed maintenance report and authorised end-of-work confirmation.",
+          "page": 64
+        },
+        {
+          "key": "WM-05-WE03",
+          "title": "Addressable equipment",
+          "teachingText": "Match event history to a specific panel, loop and point. Observe the competent person’s service method, approved tester and recorded response. Separate an acknowledged condition from an independently verified restoration.",
+          "promptType": "Evidence",
+          "prompt": "Attach consultation, work narrative, identified results and follow-up action.",
+          "page": 64
+        },
+        {
+          "key": "WM-05-WE04",
+          "title": "Aspirating equipment",
+          "teachingText": "Review historical airflow or service records with the specialist. Compare the same sampling network and conditions. Ask how building changes, filter history and pipe condition influence interpretation. Record the approved work and final review.",
+          "promptType": "Evidence",
+          "prompt": "Submit a before-and-after narrative including instrument or report identity and relevant network revision.",
+          "page": 64
+        },
+        {
+          "key": "WM-05-WE05",
+          "title": "Audit service documents",
+          "teachingText": "Trace one event from the job request to the logbook, service record and client report. Compare the evidence with current requirements selected by the mentor. Highlight a missing field, inconsistent date or unresolved item.",
+          "promptType": "Evidence",
+          "prompt": "Attach the document review checklist and corrective action record with references.",
+          "page": 65
+        },
+        {
+          "key": "WM-05-WE06",
+          "title": "Complete the paperwork",
+          "teachingText": "Prepare the permitted portions of a service report. Record actual actions, test outcomes, exceptions, client communication and custody. Ask the responsible person to review corrections and release the record.",
+          "promptType": "Evidence",
+          "prompt": "Attach the redacted approved version and distinguish your entries from the supervisor’s decision.",
+          "page": 65
+        },
+        {
+          "key": "WM-05-WE07",
+          "title": "Track disposal",
+          "teachingText": "Observe how the workplace identifies removed equipment, classifies waste and uses authorised storage and disposal routes. Ask which rules and product guidance apply to batteries or specialist detectors. Do not dismantle discarded components.",
+          "promptType": "Evidence",
+          "prompt": "Provide a redacted disposal trail, the applicable references and the responsible person’s confirmation.",
+          "page": 65
+        }
+      ],
+      "activity": {
+        "title": "Follow a service record",
+        "scenario": "A maintenance sheet identifies an addressable point. The client copy names a different loop. A removed component went to stores without a receipt. The trainee observed the briefing and helped with records.",
+        "workedExample": "An evidence chain can link service S8 to old asset A, replacement B and return receipt R4. If R4 is absent, mark custody unconfirmed and request verification from the person handling returns.",
+        "questions": [
+          "How will you resolve the loop discrepancy?",
+          "What should be recorded for the removed item?",
+          "Which tasks may be claimed?"
+        ],
+        "submission": "Service comparison, contribution statement and disposal evidence trail."
+      }
+    },
+    {
+      "module": "WM-06",
+      "curriculumModule": "WM-06",
+      "title": "Commissioning work experience",
+      "section": "Work experience",
+      "credits": 12,
+      "goal": "Witness commissioning across system types and explain how verified results reach the client.",
+      "guidance": "Use the matching workplace sheet for each experience. Claim only work you actually observed, assisted with or performed within your authority.",
+      "learnerPage": 67,
+      "lessons": [
+        {
+          "key": "WM-06-WE01",
+          "title": "Conventional system",
+          "teachingText": "Observe the pre-test interview and confirm the controlled drawings used. Assist the competent commissioner within scope. Track one area from design expectation to witnessed indication and the issued record. Identify the recipient.",
+          "promptType": "Evidence",
+          "prompt": "Submit preparation notes, an account of work actually done and a document distribution list.",
+          "page": 67
+        },
+        {
+          "key": "WM-06-WE02",
+          "title": "Addressable system",
+          "teachingText": "Check how the witness identifies panel, loop, address, device text and physical room. Observe a comparison with the matrix. Record discrepancies, affected tests and the approved decision on retesting. Separate your assistance from the commissioner’s judgement.",
+          "promptType": "Evidence",
+          "prompt": "Attach the interview summary, witnessed results, exceptions and distribution trail.",
+          "page": 67
+        },
+        {
+          "key": "WM-06-WE03",
+          "title": "Aspirating system",
+          "teachingText": "Ask the specialist to identify the approved sampling model, test basis and corresponding network revision. Observe recorded results against the agreed criteria. Note any mismatch between the design report and physical labelling.",
+          "promptType": "Evidence",
+          "prompt": "Submit briefing notes, a witnessed comparison and the recipient of the signed report.",
+          "page": 67
+        },
+        {
+          "key": "WM-06-WE04",
+          "title": "Extinguishant system",
+          "teachingText": "Confirm who controls the specialist work, what remains outside the learner role and how conditions are communicated. Observe only authorised activity from the assigned location. Document the evidence of coordinated review without recording sensitive operating details.",
+          "promptType": "Evidence",
+          "prompt": "File the authorised observation report, limitations and record of outstanding issues.",
+          "page": 67
+        },
+        {
+          "key": "WM-06-WE05",
+          "title": "Assemble handover documents",
+          "teachingText": "With the commissioner identify required certificates, authorised signatories, drawings, manuals, test records, exception lists and training records. Build a distribution list by stakeholder. Check how controlled copies are stored and recovered.",
+          "promptType": "Evidence",
+          "prompt": "Submit the document index, applicable references, signatory roles, custody and missing items.",
+          "page": 68
+        },
+        {
+          "key": "WM-06-WE06",
+          "title": "Observe formal transfer",
+          "teachingText": "Observe the actual client handover. Record what was explained, questions asked, exceptions accepted for follow-up, and which copies each party retains. Confirm whether an acknowledgement documents receipt, training or technical acceptance.",
+          "promptType": "Evidence",
+          "prompt": "Attach a redacted handover report, references and retained-copy list. Trace one open item to its owner.",
+          "page": 68
+        }
+      ],
+      "activity": {
+        "title": "A handover with an open defect",
+        "scenario": "A client signs a receipt for manuals. One interface witness sheet is blank and the operator has not attended the briefing. The learner compiled the handover index.",
+        "workedExample": "A distribution line reads “Drawing D5 revision 3, issued to facilities lead, receipt H7, training outstanding”. This proves receipt for one controlled item. It makes no claim about the technical outcome.",
+        "questions": [
+          "Which claims are supported?",
+          "What closes the two outstanding items?",
+          "How should the workplace record finish?"
+        ],
+        "submission": "Document index, witnessed exception sheet and distribution record."
+      }
+    }
+  ]
+}

@@ -11,6 +11,8 @@ Status: **planning / architecture baseline**, 2026-12-23. This is a living recor
 
 Start with the [BMS learning path and first simulator lesson](12-BMS-LEARNING-PATH.md). TDSA introduces BMS, then Fire & Security, followed by fire detection and the Fire Alarm Installer pilot.
 
+The [Fire Alarm Technician learner pack](Learning-Material/Fire-Alarm-Technician/README.md) includes 20 draft modules, a curriculum map and a JSON export for future LMS integration. Technical review is pending.
+
 ## Read first
 1. [Project charter](01-PROJECT-CHARTER.md)
 2. [Current-state audit](02-CURRENT-STATE.md)
